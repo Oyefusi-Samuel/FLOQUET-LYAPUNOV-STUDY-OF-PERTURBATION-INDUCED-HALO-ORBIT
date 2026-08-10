@@ -213,6 +213,3 @@ MIT License - See LICENSE file
 
 ---
 
-**Questions?** See COMPLETE_FIX_GUIDE.md or check inline code comments.
-
-**Last Updated**: August 2025
