@@ -1,215 +1,58 @@
-# Floquet Stability Analysis of Halo Orbits
-## Earth-Moon Cislunar Dynamics Framework
+# Perturbed Earth–Moon halo orbit families — Floquet analysis
 
-A MATLAB framework for analyzing the stability of periodic halo orbits in the Circular Restricted Three-Body Problem (CR3BP) using Floquet theory and perturbation modeling.
+MATLAB code for the revised paper *A Comparative Floquet Study of Perturbed
+Earth–Moon Halo Orbit Families: Re-Corrected Periodic Orbits, Bicircular
+Resonances and Station-Keeping Cost* (A. Osadugba, S. Oyefusi).
 
----
+Every table, figure and number in the paper is produced by this code.
 
-## Quick Start
+## Quick start
 
-### Prerequisites
-- MATLAB R2019b or later
-- Optimization Toolbox
-
-### Installation
-```bash
-cd floquet_stability_analysis
-setup_paths
-```
-
-### Run Complete Analysis
 ```matlab
-run_all_analysis
+>> run_all_analysis          % everything, in order (a few hours)
 ```
-
-This generates:
-- **data/** - 5 MAT files with numerical results
-- **results/** - 10+ analysis plots (PNG files)
-
----
-
-## Analysis Workflow
-
-### Step 1: Design Halo Orbits
+or one stage at a time:
 ```matlab
-main_01_halo_orbit_design
+>> run('src/main_01_orbit_families.m')    % families, bifurcations, Richardson seeds
+>> run('src/main_02_perturbed_orbits.m')  % orbits re-solved in each perturbed model
+>> run('src/main_03_bicircular.m')        % moving Sun: resonant orbits + solar phase
+>> run('src/main_04_station_keeping.m')   % Monte-Carlo station-keeping cost
+>> run('src/main_05_numerical_checks.m')  % JPL catalogue, tolerances, trace/det checks
+>> run('src/make_tables.m')               % writes results/tables/*.tex for LaTeX
 ```
-**Output**: `data/refined_orbits.mat`
-- Refined initial conditions for L1, L2, L3 halo orbits
-- Periods and amplitudes
-- Convergence metrics
+Requirements: MATLAB R2019b or later (no toolboxes needed; `webread` is used
+for the JPL check). The code also runs in GNU Octave 8 except the figures.
 
-### Step 2: Floquet Stability Analysis
-```matlab
-main_02_floquet_stability
+## What each stage does
+
+| Stage | Output | Paper |
+|---|---|---|
+| 1 Planar Lyapunov families → halo bifurcation (ν₂ = +1) → halo families to NRHO; vertical families; Richardson seeds | `data/families.mat` | Sect. 4.1, Figs. 1–3, Table 2 |
+| 2 Every orbit re-solved in each autonomous model (fixed Sun, SRP, lunar J₂, Earth radiation, all) before its monodromy matrix is computed | `data/perturbed.mat` | Sect. 4.2, Fig. 4, Table 3 |
+| 3 Bicircular model: p:q synodic-resonant periodic orbits by homotopy on the Sun's mass; one-month finite-time exponents vs Sun phase | `data/bicircular.mat` | Sects. 4.3–4.4, Figs. 5–6, Tables 4–5 |
+| 4 x-axis-crossing station keeping, Monte Carlo over navigation/execution errors | `data/station_keeping.mat` | Sect. 4.5, Fig. 7, Table 6 |
+| 5 JPL periodic-orbit catalogue benchmark, tolerance study, tr M = Σρ and det M = 1 checks | `data/checks.mat` | Sect. 4.6 |
+
+## Models and parameters
+All constants are in `functions/model_params.m` (canonical Earth–Moon units,
+μ = 0.0121505856, LU = 384 400 km, TU = 375 200 s; Sun from the bicircular
+model; spacecraft A/m = 0.01 m²/kg, C_r = 1.3). Perturbing accelerations, with
+explicit vector origins, are in `functions/pert_accel.m`.
+
+## Folder layout
 ```
-**Output**: `data/stability_results.mat`
-- Monodromy matrices
-- Floquet multipliers (eigenvalues)
-- STM evolution plots
-
-### Step 3: Perturbation Analysis
-```matlab
-main_03_srp_perturbation
-main_04_perturbation_suite
-```
-**Output**: `data/perturbation_results.mat`
-- Solar radiation pressure effects
-- Lunar J2, Earth albedo, Sun gravity
-- Comparative stability metrics
-
-### Step 4: Extract Results for Publication
-```matlab
-extract_paper_tables
-```
-**Output**: Formatted tables (copy-paste into Word/LaTeX)
-- Table 1: Refined orbital initial conditions
-- Table 2: Floquet multipliers (unperturbed)
-- Table 3-4: Perturbed multipliers
-- Table 5: Error metrics
-
----
-
-## Key Parameters
-
-| Parameter | Value | Description |
-|-----------|-------|---|
-| μ | 0.0121505856 | Earth-Moon mass ratio |
-| LU | 384,400 km | Canonical length unit |
-| TU | 375,200 s | Canonical time unit |
-| **L1 z-amplitude** | 0.01 LU | 3,844 km |
-| **L2 z-amplitude** | 0.02 LU | 7,688 km |
-| **L3 z-amplitude** | 0.03 LU | 11,532 km |
-
----
-
-## Results Summary
-
-### Refined Halo Orbits
-Three canonical halo orbits designed around L1, L2, L3 with periodicity errors < 1e-10.
-
-### Floquet Stability
-Eigenvalue analysis shows:
-- **L1, L2**: Marginally stable (multipliers near unit circle)
-- **L3**: Stable configuration
-- **Solar gravity**: 88-98% Floquet shift (most destabilizing)
-- **J2, SRP, Albedo**: < 5% effects
-
-### Perturbation Ranking
-1. **Solar gravity** - Dominant effect
-2. **Lunar J2** - Modest (~1-5%)
-3. **Earth albedo** - Minor (< 1%)
-4. **Solar radiation pressure** - Minimal (< 1%)
-
----
-
-## File Organization
-
-```
-floquet_stability_analysis/
-├── src/
-│   ├── main_01_halo_orbit_design.m
-│   ├── main_02_floquet_stability.m
-│   ├── main_03_srp_perturbation.m
-│   ├── main_04_perturbation_suite.m
-│   ├── main_07_error_analysis.m
-│   └── main_08_corrector_convergence.m
-├── functions/              # Custom functions
-├── data/                   # Generated MAT files
-├── results/                # Generated plots
-├── setup_paths.m
-├── run_all_analysis.m
-└── extract_paper_tables.m
+functions/   building blocks (dynamics, correctors, continuation, plots)
+src/         the five analysis stages and make_tables
+data/        saved results (.mat)
+results/     figures/ (PDF + PNG), tables/ (LaTeX), run_log.txt
+legacy/      scripts of the first submission (kept for transparency, see legacy/README.md)
 ```
 
----
-
-## Usage Examples
-
-### Extract specific values
-```matlab
-load('data/refined_orbits.mat')
-L1_period = periods(1)
-L2_initial_state = orbit_states(2, 1:6)
-
-load('data/stability_results.mat')
-L1_floquet = floquet_multipliers{1}
-L1_max_eigenvalue = max(abs(L1_floquet))
-```
-
-### Run single analysis
-```matlab
-main_01_halo_orbit_design    % Just orbit design
-main_02_floquet_stability    % Just stability analysis
-```
-
-### Customize parameters
-Edit these in main scripts:
-- `Az_km_list` - Halo orbit amplitudes
-- `odeset('RelTol', ...)` - Integration accuracy
-- Perturbation parameters in main_04
-
----
-
-## Output Files
-
-### Data Files (data/)
-- `refined_orbits.mat` - Orbit trajectories, periods, initial conditions
-- `stability_results.mat` - Monodromy matrices, Floquet multipliers
-- `perturbation_results.mat` - Perturbed stability results
-- `error_analysis_results.mat` - Error metrics
-
-### Plots (results/)
-- `floquet_multipliers.png` - Unit circle visualization
-- `perturbation_comparison.png` - All perturbations
-- `monte_carlo_analysis.png` - Sensitivity analysis
-- `corrector_convergence.png` - Algorithm performance
-
----
-
-## Methodology
-
-**Orbit Refinement**: Single-shooting differential correction with half-period symmetry
-- Convergence tolerance: ||F|| < 1e-10
-- Integration tolerances: RelTol=1e-12, AbsTol=1e-12
-- Typical iterations: 15-25
-
-**Stability Analysis**: Floquet theory via monodromy matrix eigenvalues
-- State Transition Matrix (STM) integrated as 42D system
-- Full period integration with variational equations
-- High-precision eigenvalue computation
-
-**Perturbations**: Modeled as accelerations in CR3BP
-- Solar gravity: Constant Sun position [389, 0, 0] LU
-- Lunar J2: J2 = 2.032e-4, R_moon = 1737.1 km
-- Earth albedo: Reflected + thermal radiation
-- Solar radiation pressure: P0 = 4.56e-6 N/m²
-
----
-
-## Performance
-
-| Task | Time |
-|------|------|
-| Orbit design | 3-5 min |
-| Floquet analysis | 1 min |
-| Each perturbation | 1-5 min |
-| Error analysis (1000 MC) | 3 min |
-| **Total** | **~15 min** |
-
----
-
-## References
-
-- Howell, K. C. (1984). Three-dimensional periodic halo orbits. *Celestial Mechanics*, 32(1), 53-71.
-- Richardson, D. L. (1980). Analytic construction of periodic orbits about the collinear points. *Celestial Mechanics*, 22(3), 241-253.
-- Gómez, G., et al. (2001). Dynamics and mission design near libration points. World Scientific.
-
----
+## Note on the first submission
+The first version's L1 and L3 orbits were vertical Lyapunov orbits, and its
+perturbed multipliers were computed along the unperturbed initial state
+(not a periodic orbit of the perturbed model). Both issues are corrected
+here; see the paper and `legacy/README.md`.
 
 ## License
-
-MIT License - See LICENSE file
-
----
-
+MIT
