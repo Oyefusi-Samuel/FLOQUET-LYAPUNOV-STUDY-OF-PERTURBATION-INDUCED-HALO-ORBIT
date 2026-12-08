@@ -25,26 +25,50 @@ fprintf('Synodic period %.6f TU = %.3f d\n', Tsyn, Tsyn*P0.TU/86400);
 %% ---- Part A: resonant periodic orbits -----------------------------------
 cases = struct('L', {1, 1, 2, 2, 2}, 'p', {5, 3, 2, 5, 9}, 'q', {2, 1, 1, 2, 2}, ...
                'tag', {'L1 halo 5:2', 'L1 halo 3:1', 'L2 halo 2:1', 'L2 halo 5:2', 'L2 NRHO 9:2'});
-extras = {{}, {'srp'}};
+% Symmetric resonant orbits: the Sun on the x-axis (theta0 = 0 or pi) when
+% the spacecraft is at either of its two perpendicular xz-crossings
+% (crossing A: the family's x0 crossing; crossing B: half a revolution later).
+% Some combinations are the same orbit shifted in time; they are flagged by
+% make_tables. Method: multiple shooting + pseudo-arclength continuation in
+% the Sun's mass (BCR4BP_MS_CONTINUE), which follows folds and reports when
+% a resonant orbit stops existing before the full Sun mass is reached.
 resA = {};
 t0 = tic;
 for c = 1:numel(cases)
     F = fam.(sprintf('L%d', cases(c).L)).halo;
-    for th = [0 pi]
-        ug = [];
-        for e = 1:numel(extras)
-            % gravity-only orbit first; the SRP case starts from it
-            o = bcr4bp_resonant(F, cases(c).p, cases(c).q, th, extras{e}, ug);
-            if e == 1 && o.ok, ug = o.u; end
-            o.tag = cases(c).tag; o.L = cases(c).L;
-            resA{end+1} = o; %#ok<SAGROW>
-            if o.ok
-                fprintf('%-12s th0=%4.0f %-4s | rho_max CR3BP %10.4f  per-rev BCR4BP %10.4f  rate %+7.2f%%  rp %6.0f -> %6.0f km | checks %.0e %.0e\n', ...
-                    o.tag, th*180/pi, strjoin(extras{e}, '+'), o.S_cr3bp.lmax, o.lmax_per_rev, ...
-                    100*o.drel_rate, o.rp_cr3bp_km, o.rp_km, o.S.closure, o.S.trace_check);
-            else
-                fprintf('%-12s th0=%4.0f %-4s | FAILED (eps reached %.2f)\n', o.tag, th*180/pi, ...
-                    strjoin(extras{e}, '+'), o.eps_reached);
+    p = cases(c).p;  q = cases(c).q;  Tres = q*Tsyn/p;
+    % CR3BP member with period Tres (crossing A)
+    T = arrayfun(@(m) m.S.T, F);
+    k = find((T(1:end-1) - Tres).*(T(2:end) - Tres) <= 0, 1);
+    if isempty(k), fprintf('%s: no member with this period\n', cases(c).tag); continue; end
+    w = (Tres - T(k))/(T(k+1) - T(k));
+    u = F(k).u + w*(F(k+1).u - F(k).u);  u(4) = Tres/2;
+    ucA = correct_symmetric(u, P0, struct('free',[1 2 3]));
+    % the same orbit started at its other xz-crossing (crossing B)
+    XB  = propagate([ucA(1);0;ucA(2);0;ucA(3);0], 0, Tres/2, P0, false);
+    ucB = correct_symmetric([XB(1); XB(3); XB(5); Tres/2], P0, struct('free',[1 2 3]));
+    starts = {ucA, ucB};  names = {'A', 'B'};
+    for cr = 1:2
+        for th = [0 pi]
+            % gravity only (homotopy on the Sun mass), then SRP added on top
+            og = bcr4bp_ms_continue(starts{cr}, p, q, th, {});
+            os = og;
+            if og.ok
+                os = bcr4bp_ms_continue(starts{cr}, p, q, th, {'srp'}, [], og.Z);
+            end
+            for o = {og, os}
+                oo = o{1};
+                oo.tag = cases(c).tag; oo.L = cases(c).L; oo.cross = names{cr};
+                resA{end+1} = oo; %#ok<SAGROW>
+                if oo.ok
+                    fprintf('%-12s cr %s th0=%4.0f %-4s | rho/rev CR3BP %10.4f  BCR4BP %10.4f  rate %+7.2f%%  rp %6.0f -> %6.0f km | closure %.0e trace(rel) %.0e\n', ...
+                        oo.tag, oo.cross, th*180/pi, strjoin(oo.extra, '+'), oo.S_cr3bp.lmax, oo.lmax_per_rev, ...
+                        100*oo.drel_rate, oo.rp_cr3bp_km, oo.rp_km, oo.S.closure, oo.S.trace_check/abs(trace(oo.S.M)));
+                else
+                    fprintf('%-12s cr %s th0=%4.0f %-4s | does not persist: branch turns back at eps = %.3f (%s)\n', ...
+                        oo.tag, oo.cross, th*180/pi, strjoin(oo.extra, '+'), oo.fold_eps, oo.msg);
+                end
+                if ~og.ok, break; end      % no SRP case without a gravity solution
             end
         end
     end

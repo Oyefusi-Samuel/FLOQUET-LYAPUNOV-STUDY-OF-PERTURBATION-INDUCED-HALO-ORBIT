@@ -38,7 +38,10 @@ models = struct( ...
 
 % ---- orbits to study: a spread of members of each family ----------------
 sets = {};
-pick = @(F, n) F(unique(round(linspace(1, numel(F), min(n, numel(F))))));
+% For each family member, the coordinate held fixed during re-correction is
+% the one (x0 or z0) that changes fastest along the family at that member,
+% so that it picks out ONE orbit (no fold in that coordinate nearby).
+pick = @(F, n) pick_members(F, n);
 sets{end+1} = struct('name','L1 halo',     'orbits', pick(fam.L1.halo, 12));  %#ok<*SAGROW>
 sets{end+1} = struct('name','L2 halo',     'orbits', pick(fam.L2.halo, 12));
 sets{end+1} = struct('name','L3 halo',     'orbits', pick(fam.L3.halo, 6));
@@ -46,7 +49,7 @@ sets{end+1} = struct('name','L1 vertical', 'orbits', pick(fam.L1.vertical, 4));
 sets{end+1} = struct('name','L3 vertical', 'orbits', pick(fam.L3.vertical, 4));
 % the three orbits of the first submission (re-solved), to compare with
 % the reviewers' independent numbers
-subm = struct('u', {fam.L1.submitted.u, fam.L2.halo(1).u, fam.L3.submitted.u});
+subm = struct('u', {fam.L1.submitted.u, fam.L2.halo(1).u, fam.L3.submitted.u}, 'free', {[1 3 4], [1 3 4], [1 3 4]});
 subm(2).u = correct_symmetric([1.180503092628; 0.02; -0.158134333287; 3.412257/2], ...
                               P0, struct('free',[1 3 4]));
 sets{end+1} = struct('name','Submitted orbits', 'orbits', subm);
@@ -64,7 +67,7 @@ for s = 1:numel(sets)
         for m = 1:numel(models)
             P1 = model_params(models(m).list);
             P1.sun.theta0 = models(m).theta0;
-            [u1, ok, info] = recorrect(u0, P1);
+            [u1, ok, info] = recorrect(u0, P1, O(i).free);
             r.key = models(m).key; r.ok = ok; r.u = u1; r.homotopy = info.homotopy;
             if ok
                 r.S      = orbit_stability(u1, P1);
@@ -93,3 +96,17 @@ save(fullfile('data','perturbed.mat'), 'res', 'models');
 fprintf('Saved data/perturbed.mat\n');
 
 plot_perturbed(res, models, P0);
+
+function O = pick_members(F, n)
+% n members spread along family F, each with the free-variable choice
+idx = unique(round(linspace(1, numel(F), min(n, numel(F)))));
+U = [F.u];
+O = struct('u', {}, 'free', {});
+for k = idx
+    a = max(1, k-1); b = min(numel(F), k+1);
+    d = U(:,b) - U(:,a);
+    if abs(d(1)) >= abs(d(2)), free = [2 3 4];      % x0 changes faster: fix x0
+    else,                      free = [1 3 4]; end  % z0 changes faster: fix z0
+    O(end+1) = struct('u', F(k).u, 'free', free); %#ok<AGROW>
+end
+end

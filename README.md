@@ -1,7 +1,7 @@
 # Perturbed Earth–Moon halo orbit families — Floquet analysis
 
 MATLAB code for the revised paper *A Comparative Floquet Study of Perturbed
-Earth–Moon Halo Orbit Families: Re-Corrected Periodic Orbits, Bicircular
+Earth–Moon Halo Orbit Families: Periodic Orbits, Bicircular
 Resonances and Station-Keeping Cost* (A. Osadugba, S. Oyefusi).
 
 Every table, figure and number in the paper is produced by this code.
@@ -21,7 +21,9 @@ or one stage at a time:
 >> run('src/make_tables.m')               % writes results/tables/*.tex for LaTeX
 ```
 Requirements: MATLAB R2019b or later (no toolboxes needed; `webread` is used
-for the JPL check). The code also runs in GNU Octave 8 except the figures.
+for the JPL check). Stage 4 runs its Monte-Carlo samples in parallel if the Parallel Computing
+Toolbox is installed (otherwise serially). Stages 1-3 also run in GNU Octave 8,
+except the figures.
 
 ## What each stage does
 

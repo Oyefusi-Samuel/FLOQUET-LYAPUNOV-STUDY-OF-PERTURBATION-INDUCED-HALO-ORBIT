@@ -40,6 +40,10 @@ for i = 1:size(q,1)
     col = @(n) find(strcmpi(fld, n), 1);
     D = D(:, [col('x') col('y') col('z') col('vx') col('vy') col('vz') ...
               col('jacobi') col('period') col('stability')]);   % x y z vx vy vz C T stab
+    if i == 1                                    % show what was received
+        fprintf('JPL fields: %s\n', strjoin(fld', ', '));
+        fprintf('JPL first row parsed: %s\n', mat2str(D(1,:), 8));
+    end
     mu_jpl = str2double(J.system.mass_ratio);
     Pj = P; Pj.mu = mu_jpl;
     idx = unique(round(linspace(1, size(D,1), min(15, size(D,1)))));
@@ -52,13 +56,13 @@ for i = 1:size(q,1)
         nu_ours = (lmax + 1/lmax)/2;
         clo(k) = norm(XT - X0);
         % JPL 'stability' index: (|lambda_max| + 1/|lambda_max|)/2
-        nuerr(k) = abs(nu_ours - r(9))/r(9);
+        nuerr(k) = abs(nu_ours - r(9))/abs(r(9));
         rows(k,:) = [T, r(9), nu_ours, clo(k), max(abs(X0(3)))];
     end
     chk.jpl(end+1) = struct('name', q{i,1}, 'n', numel(idx), 'closure_max', max(clo), ...
-        'nu_relerr_max', max(nuerr), 'mu_jpl', mu_jpl, 'rows', rows); %#ok<SAGROW>
+        'nu_relerr_max', max(nuerr, [], 'omitnan'), 'mu_jpl', mu_jpl, 'rows', rows); %#ok<SAGROW>
     fprintf('JPL %-12s: %2d orbits, max closure %.1e, max rel. diff in stability index %.1e (mu_JPL = %.15f)\n', ...
-        q{i,1}, numel(idx), max(clo), max(nuerr), mu_jpl);
+        q{i,1}, numel(idx), max(clo), max(nuerr, [], 'omitnan'), mu_jpl);
 end
 
 %% 2. Tolerance study ----------------------------------------------------

@@ -213,3 +213,1145 @@ Exact collinear points: L1 0.8369151258  L2 1.1556821654  L3 -1.0050626458
 
 Total time 0.2 min
 Saved data/families.mat
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set 'ContentType' to
+'image' for better performance. <a href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+{Undefined variable 'stages'.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_all_analysis', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m', 17)" style="font-weight:bold">run_all_analysis</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m',17,0)">line 17</a>)
+    fprintf('######## %s done in %.1f min ########\n', stages{k}, toc(t)/60);
+                                                       ^^^^^^^^^
+} 
+clear
+clc
+run_all_analysis
+
+
+######## main_01_orbit_families ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+Exact collinear points: L1 0.8369151258  L2 1.1556821654  L3 -1.0050626458
+
+===== L1 planar Lyapunov family =====
+    1  x0=0.83533362 z0=+0.00000000 vy0=+0.01339848 T=2.692112  lmax=2.6719e+03 nu2=+0.98464 rp=57393 km
+    2  x0=0.83458572 z0=+0.00000000 vy0=+0.01984769 T=2.692752  lmax=2.6676e+03 nu2=+0.98483 rp=57085 km
+    3  x0=0.83362732 z0=+0.00000000 vy0=+0.02822209 T=2.693960  lmax=2.6596e+03 nu2=+0.98520 rp=56675 km
+    4  x0=0.83240545 z0=+0.00000000 vy0=+0.03908424 T=2.696173  lmax=2.6450e+03 nu2=+0.98588 rp=56131 km
+    5  x0=0.83085873 z0=+0.00000000 vy0=+0.05314453 T=2.700147  lmax=2.6191e+03 nu2=+0.98709 rp=55401 km
+    6  x0=0.82892037 z0=+0.00000000 vy0=+0.07127735 T=2.707184  lmax=2.5741e+03 nu2=+0.98924 rp=54423 km
+    7  x0=0.82692611 z0=+0.00000000 vy0=+0.09055470 T=2.717146  lmax=2.5122e+03 nu2=+0.99225 rp=53327 km
+    8  x0=0.82503045 z0=+0.00000000 vy0=+0.10948134 T=2.729573  lmax=2.4379e+03 nu2=+0.99599 rp=52198 km
+    9  x0=0.82323275 z0=+0.00000000 vy0=+0.12797419 T=2.744433  lmax=2.3531e+03 nu2=+1.00043 rp=51040 km
+   10  x0=0.82153073 z0=+0.00000000 vy0=+0.14595402 T=2.761666  lmax=2.2600e+03 nu2=+1.00551 rp=49859 km
+   11  x0=0.81992051 z0=+0.00000000 vy0=+0.16334883 T=2.781184  lmax=2.1608e+03 nu2=+1.01119 rp=48665 km
+   12  x0=0.81839681 z0=+0.00000000 vy0=+0.18009716 T=2.802870  lmax=2.0578e+03 nu2=+1.01739 rp=47460 km
+   13  x0=0.81695312 z0=+0.00000000 vy0=+0.19615079 T=2.826582  lmax=1.9531e+03 nu2=+1.02403 rp=46258 km
+
+----- L1 halo bifurcation -----
+  x0 = 0.82339090, T = 2.742994, Ax = 6037 km, Ay = 21512 km
+
+===== L1 halo family =====
+    1  x0=0.82338253 z0=+0.01186696 vy0=+0.12863956 T=2.743957  lmax=2.3127e+03 nu2=+0.99711 rp=51027 km
+    2  x0=0.82338841 z0=+0.02332070 vy0=+0.13489639 T=2.746651  lmax=2.1801e+03 nu2=+0.98761 rp=50705 km
+    3  x0=0.82349803 z0=+0.03624467 vy0=+0.14560469 T=2.751559  lmax=1.9501e+03 nu2=+0.96449 rp=50129 km
+    4  x0=0.82389373 z0=+0.05131793 vy0=+0.16114551 T=2.759272  lmax=1.6157e+03 nu2=+0.91045 rp=49227 km
+    5  x0=0.82491967 z0=+0.06985069 vy0=+0.18213545 T=2.770401  lmax=1.1807e+03 nu2=+0.78075 rp=47844 km
+    6  x0=0.82671104 z0=+0.08939512 vy0=+0.20414176 T=2.781515  lmax=7.7093e+02 nu2=+0.53572 rp=46080 km
+    7  x0=0.82939179 z0=+0.11008941 vy0=+0.22558527 T=2.787529  lmax=4.4125e+02 nu2=+0.13208 rp=43791 km
+    8  x0=0.83327710 z0=+0.13242574 vy0=+0.24536005 T=2.776217  lmax=2.1104e+02 nu2=-0.43157 rp=40633 km
+    9  x0=0.83790357 z0=+0.15124520 vy0=+0.25820960 T=2.733809  lmax=9.7664e+01 nu2=-0.86942 rp=36995 km
+   10  x0=0.84198445 z0=+0.16241956 vy0=+0.26308238 T=2.678835  lmax=5.5253e+01 nu2=-0.99704 rp=34057 km
+   11  x0=0.84578054 z0=+0.16967519 vy0=+0.26416661 T=2.620996  lmax=3.5062e+01 nu2=-0.96875 rp=31588 km
+   12  x0=0.84949737 z0=+0.17486897 vy0=+0.26315281 T=2.562356  lmax=2.3504e+01 nu2=-0.86978 rp=29399 km
+   13  x0=0.85322796 z0=+0.17883404 vy0=+0.26073592 T=2.503528  lmax=1.6106e+01 nu2=-0.74067 rp=27386 km
+   14  x0=0.85702068 z0=+0.18200561 vy0=+0.25725135 T=2.444748  lmax=1.1014e+01 nu2=-0.60378 rp=25490 km
+   15  x0=0.86090540 z0=+0.18463945 vy0=+0.25287539 T=2.386128  lmax=7.3348e+00 nu2=-0.47496 rp=23675 km
+   16  x0=0.86490454 z0=+0.18690036 vy0=+0.24770046 T=2.327740  lmax=4.5886e+00 nu2=-0.37213 rp=21924 km
+   17  x0=0.86903850 z0=+0.18890341 vy0=+0.24176686 T=2.269641  lmax=2.4912e+00 nu2=-0.33060 rp=20215 km
+   18  x0=0.87332903 z0=+0.19073587 vy0=+0.23507636 T=2.211896  lmax=1.0000e+00 nu2=-0.57491 rp=18537 km
+   19  x0=0.87780206 z0=+0.19247073 vy0=+0.22759614 T=2.154582  lmax=1.0000e+00 nu2=-1.09873 rp=16879 km
+   20  x0=0.88249105 z0=+0.19417687 vy0=+0.21925592 T=2.097810  lmax=1.5660e+00 nu2=-1.59715 rp=15234 km
+   21  x0=0.88744185 z0=+0.19592962 vy0=+0.20993691 T=2.041742  lmax=2.4975e+00 nu2=-2.23971 rp=13589 km
+   22  x0=0.89272138 z0=+0.19782591 vy0=+0.19944757 T=1.986642  lmax=3.1616e+00 nu2=-2.74560 rp=11936 km
+   23  x0=0.89843480 z0=+0.20001375 vy0=+0.18747066 T=1.932975  lmax=3.6730e+00 nu2=-3.13075 rp=10256 km
+   24  x0=0.90476564 z0=+0.20276553 vy0=+0.17343480 T=1.881694  lmax=4.0730e+00 nu2=-3.41826 rp=8523 km
+   25  x0=0.91209006 z0=+0.20672201 vy0=+0.15613230 T=1.835289  lmax=4.4057e+00 nu2=-3.64108 rp=6678 km
+   26  x0=0.92139485 z0=+0.21419108 vy0=+0.13214990 T=1.804357  lmax=4.7721e+00 nu2=-3.87754 rp=4565 km
+   27  x0=0.92611944 z0=+0.22030541 vy0=+0.11867195 T=1.808568  lmax=5.0032e+00 nu2=-4.03372 rp=3567 km
+   28  x0=0.93006750 z0=+0.22861972 vy0=+0.10596835 T=1.834181  lmax=5.2696e+00 nu2=-4.21804 rp=2731 km
+   29  x0=0.93246306 z0=+0.23825723 vy0=+0.09634708 T=1.877274  lmax=5.4872e+00 nu2=-4.35860 rp=2151 km
+
+===== L2 planar Lyapunov family =====
+    1  x0=1.15559196 z0=+0.00000000 vy0=+0.00048921 T=3.373258  lmax=1.4536e+03 nu2=+0.96691 rp=64480 km
+    2  x0=1.15676608 z0=+0.00000000 vy0=-0.00590389 T=3.373308  lmax=1.4532e+03 nu2=+0.96696 rp=64094 km
+    3  x0=1.15827733 z0=+0.00000000 vy0=-0.01421694 T=3.373547  lmax=1.4516e+03 nu2=+0.96716 rp=63488 km
+    4  x0=1.16021531 z0=+0.00000000 vy0=-0.02502563 T=3.374162  lmax=1.4474e+03 nu2=+0.96767 rp=62681 km
+    5  x0=1.16268714 z0=+0.00000000 vy0=-0.03907571 T=3.375491  lmax=1.4385e+03 nu2=+0.96878 rp=61595 km
+    6  x0=1.16581484 z0=+0.00000000 vy0=-0.05732838 T=3.378159  lmax=1.4210e+03 nu2=+0.97099 rp=60126 km
+    7  x0=1.16906776 z0=+0.00000000 vy0=-0.07695606 T=3.382302  lmax=1.3945e+03 nu2=+0.97439 rp=58467 km
+    8  x0=1.17219062 z0=+0.00000000 vy0=-0.09651700 T=3.387872  lmax=1.3604e+03 nu2=+0.97888 rp=56730 km
+    9  x0=1.17517457 z0=+0.00000000 vy0=-0.11597324 T=3.395006  lmax=1.3190e+03 nu2=+0.98451 rp=54919 km
+   10  x0=1.17801133 z0=+0.00000000 vy0=-0.13527546 T=3.403857  lmax=1.2708e+03 nu2=+0.99132 rp=53042 km
+   11  x0=1.18069347 z0=+0.00000000 vy0=-0.15436021 T=3.414597  lmax=1.2167e+03 nu2=+0.99932 rp=51105 km
+   12  x0=1.18321490 z0=+0.00000000 vy0=-0.17314748 T=3.427402  lmax=1.1577e+03 nu2=+1.00850 rp=49116 km
+   13  x0=1.18557147 z0=+0.00000000 vy0=-0.19153961 T=3.442443  lmax=1.0950e+03 nu2=+1.01881 rp=47092 km
+   14  x0=1.18776175 z0=+0.00000000 vy0=-0.20942294 T=3.459860  lmax=1.0301e+03 nu2=+1.03015 rp=45043 km
+
+----- L2 halo bifurcation -----
+  x0 = 1.18089856, T = 3.415531, Ax = 11630 km, Ay = 33651 km
+
+===== L2 halo family =====
+    1  x0=1.18075824 z0=+0.01197560 vy0=-0.15668315 T=3.414358  lmax=1.1991e+03 nu2=+0.99781 rp=50850 km
+    2  x0=1.18029489 z0=+0.02461089 vy0=-0.15927250 T=3.410570  lmax=1.1579e+03 nu2=+0.99030 rp=50532 km
+    3  x0=1.17923293 z0=+0.04015045 vy0=-0.16454390 T=3.402262  lmax=1.0732e+03 nu2=+0.97166 rp=49864 km
+    4  x0=1.17712537 z0=+0.05879666 vy0=-0.17311516 T=3.386761  lmax=9.3368e+02 nu2=+0.92945 rp=48699 km
+    5  x0=1.17325154 z0=+0.08081040 vy0=-0.18498206 T=3.359898  lmax=7.3932e+02 nu2=+0.83642 rp=46873 km
+    6  x0=1.16800570 z0=+0.10153579 vy0=-0.19655997 T=3.324442  lmax=5.5166e+02 nu2=+0.68421 rp=44746 km
+    7  x0=1.16190361 z0=+0.11980591 vy0=-0.20624006 T=3.282469  lmax=3.9863e+02 nu2=+0.47758 rp=42520 km
+    8  x0=1.15537232 z0=+0.13552688 vy0=-0.21368339 T=3.235174  lmax=2.8378e+02 nu2=+0.23221 rp=40298 km
+    9  x0=1.14879075 z0=+0.14874114 vy0=-0.21899032 T=3.183900  lmax=2.0191e+02 nu2=-0.02699 rp=38142 km
+   10  x0=1.14241015 z0=+0.15966494 vy0=-0.22248073 T=3.129861  lmax=1.4493e+02 nu2=-0.27539 rp=36091 km
+   11  x0=1.13635267 z0=+0.16861082 vy0=-0.22451951 T=3.073981  lmax=1.0538e+02 nu2=-0.49500 rp=34158 km
+   12  x0=1.13065082 z0=+0.17590479 vy0=-0.22542608 T=3.016905  lmax=7.7647e+01 nu2=-0.67590 rp=32340 km
+   13  x0=1.12528818 z0=+0.18184003 vy0=-0.22544892 T=2.959056  lmax=5.7885e+01 nu2=-0.81466 rp=30628 km
+   14  x0=1.12022694 z0=+0.18666168 vy0=-0.22477084 T=2.900709  lmax=4.3533e+01 nu2=-0.91216 rp=29010 km
+   15  x0=1.11542318 z0=+0.19056762 vy0=-0.22352309 T=2.842044  lmax=3.2909e+01 nu2=-0.97172 rp=27475 km
+   16  x0=1.11083413 z0=+0.19371521 vy0=-0.22179907 T=2.783180  lmax=2.4902e+01 nu2=-0.99786 rp=26012 km
+   17  x0=1.10642118 z0=+0.19622907 vy0=-0.21966509 T=2.724196  lmax=1.8770e+01 nu2=-0.99553 rp=24611 km
+   18  x0=1.10215063 z0=+0.19820799 vy0=-0.21716813 T=2.665146  lmax=1.4004e+01 nu2=-0.96969 rp=23266 km
+   19  x0=1.09799363 z0=+0.19973060 vy0=-0.21434128 T=2.606071  lmax=1.0253e+01 nu2=-0.92515 rp=21968 km
+   20  x0=1.09392560 z0=+0.20085977 vy0=-0.21120746 T=2.546997  lmax=7.2656e+00 nu2=-0.86662 rp=20711 km
+   21  x0=1.08992559 z0=+0.20164597 vy0=-0.20778197 T=2.487948  lmax=4.8524e+00 nu2=-0.79900 rp=19492 km
+   22  x0=1.08597570 z0=+0.20212986 vy0=-0.20407424 T=2.428941  lmax=2.8414e+00 nu2=-0.72830 rp=18309 km
+   23  x0=1.08206053 z0=+0.20234422 vy0=-0.20008901 T=2.369991  lmax=1.0000e+00 nu2=-0.80094 rp=17155 km
+   24  x0=1.07816668 z0=+0.20231544 vy0=-0.19582716 T=2.311111  lmax=1.0000e+00 nu2=-1.31588 rp=16030 km
+   25  x0=1.07428243 z0=+0.20206465 vy0=-0.19128624 T=2.252315  lmax=1.0000e+00 nu2=-1.70569 rp=14933 km
+   26  x0=1.07039734 z0=+0.20160854 vy0=-0.18646084 T=2.193614  lmax=1.0000e+00 nu2=-1.99315 rp=13859 km
+   27  x0=1.06650210 z0=+0.20096002 vy0=-0.18134289 T=2.135022  lmax=1.6720e+00 nu2=-2.33121 rp=12810 km
+   28  x0=1.06258829 z0=+0.20012864 vy0=-0.17592180 T=2.076554  lmax=2.2223e+00 nu2=-2.66528 rp=11785 km
+   29  x0=1.05864829 z0=+0.19912091 vy0=-0.17018466 T=2.018224  lmax=2.5943e+00 nu2=-2.89346 rp=10785 km
+   30  x0=1.05467527 z0=+0.19794043 vy0=-0.16411650 T=1.960051  lmax=2.8429e+00 nu2=-3.02634 rp=9808 km
+   31  x0=1.05066324 z0=+0.19658798 vy0=-0.15770062 T=1.902053  lmax=2.9911e+00 nu2=-3.07612 rp=8857 km
+   32  x0=1.04660728 z0=+0.19506134 vy0=-0.15091920 T=1.844250  lmax=3.0542e+00 nu2=-3.05422 rp=7933 km
+   33  x0=1.04250395 z0=+0.19335511 vy0=-0.14375432 T=1.786667  lmax=3.0438e+00 nu2=-2.97090 rp=7039 km
+   34  x0=1.03835199 z0=+0.19146030 vy0=-0.13618969 T=1.729326  lmax=2.9692e+00 nu2=-2.83532 rp=6177 km
+   35  x0=1.03415339 z0=+0.18936377 vy0=-0.12821339 T=1.672250  lmax=2.8376e+00 nu2=-2.65560 rp=5352 km
+   36  x0=1.02991508 z0=+0.18704754 vy0=-0.11982232 T=1.615458  lmax=2.6546e+00 nu2=-2.43906 rp=4568 km
+   37  x0=1.02565135 z0=+0.18448811 vy0=-0.11102879 T=1.558960  lmax=2.4236e+00 nu2=-2.19220 rp=3832 km
+   38  x0=1.02138707 z0=+0.18165591 vy0=-0.10187016 T=1.502747  lmax=2.1437e+00 nu2=-1.92085 rp=3150 km
+   39  x0=1.01716163 z0=+0.17851564 vy0=-0.09242129 T=1.446781  lmax=1.8040e+00 nu2=-1.63019 rp=2531 km
+   40  x0=1.01303259 z0=+0.17502837 vy0=-0.08280818 T=1.390981  lmax=1.3374e+00 nu2=-1.32476 rp=1982 km
+
+===== L3 planar Lyapunov family =====
+    1  x0=-0.99720573 z0=+0.00000000 vy0=-0.01591130 T=6.218393  lmax=3.0225e+00 nu2=+0.99950 rp=763055 km
+    2  x0=-0.98573934 z0=+0.00000000 vy0=-0.03924631 T=6.218404  lmax=3.0221e+00 nu2=+0.99950 rp=758648 km
+    3  x0=-0.97091528 z0=+0.00000000 vy0=-0.06962212 T=6.218434  lmax=3.0211e+00 nu2=+0.99950 rp=752949 km
+    4  x0=-0.95178695 z0=+0.00000000 vy0=-0.10918015 T=6.218496  lmax=3.0191e+00 nu2=+0.99950 rp=745596 km
+    5  x0=-0.92717031 z0=+0.00000000 vy0=-0.16072591 T=6.218616  lmax=3.0151e+00 nu2=+0.99951 rp=736134 km
+    6  x0=-0.89561038 z0=+0.00000000 vy0=-0.22794479 T=6.218837  lmax=3.0079e+00 nu2=+0.99951 rp=724002 km
+    7  x0=-0.85537011 z0=+0.00000000 vy0=-0.31569538 T=6.219227  lmax=2.9951e+00 nu2=+0.99953 rp=708534 km
+    8  x0=-0.80447780 z0=+0.00000000 vy0=-0.43041318 T=6.219897  lmax=2.9732e+00 nu2=+0.99955 rp=688971 km
+    9  x0=-0.74591548 z0=+0.00000000 vy0=-0.56851490 T=6.220919  lmax=2.9398e+00 nu2=+0.99958 rp=666459 km
+   10  x0=-0.69001014 z0=+0.00000000 vy0=-0.70771392 T=6.222154  lmax=2.8995e+00 nu2=+0.99962 rp=644969 km
+   11  x0=-0.63693976 z0=+0.00000000 vy0=-0.84801869 T=6.223572  lmax=2.8533e+00 nu2=+0.99966 rp=624569 km
+   12  x0=-0.58685299 z0=+0.00000000 vy0=-0.98941630 T=6.225143  lmax=2.8021e+00 nu2=+0.99970 rp=605316 km
+   13  x0=-0.53986141 z0=+0.00000000 vy0=-1.13187257 T=6.226838  lmax=2.7469e+00 nu2=+0.99975 rp=587252 km
+   14  x0=-0.49603307 z0=+0.00000000 vy0=-1.27533351 T=6.228629  lmax=2.6885e+00 nu2=+0.99979 rp=570259 km
+   15  x0=-0.45538840 z0=+0.00000000 vy0=-1.41972841 T=6.230488  lmax=2.6276e+00 nu2=+0.99984 rp=553223 km
+   16  x0=-0.41789921 z0=+0.00000000 vy0=-1.56497401 T=6.232391  lmax=2.5650e+00 nu2=+0.99988 rp=536120 km
+   17  x0=-0.38349095 z0=+0.00000000 vy0=-1.71097950 T=6.234317  lmax=2.5011e+00 nu2=+0.99992 rp=519185 km
+   18  x0=-0.35204809 z0=+0.00000000 vy0=-1.85765141 T=6.236245  lmax=2.4366e+00 nu2=+0.99995 rp=502608 km
+   19  x0=-0.32342165 z0=+0.00000000 vy0=-2.00489811 T=6.238160  lmax=2.3718e+00 nu2=+0.99998 rp=486543 km
+   20  x0=-0.29743806 z0=+0.00000000 vy0=-2.15263328 T=6.240049  lmax=2.3069e+00 nu2=+1.00001 rp=471102 km
+
+----- L3 halo bifurcation -----
+  x0 = -0.30957701, T = 6.239147, Ax = 313861 km, Ay = 477792 km
+
+===== L3 halo family =====
+    1  x0=-0.30779789 z0=+0.02165970 vy0=-2.08817246 T=6.239091  lmax=2.3346e+00 nu2=+0.99999 rp=477864 km
+    2  x0=-0.30305009 z0=+0.04110859 vy0=-2.10549735 T=6.238937  lmax=2.3257e+00 nu2=+0.99998 rp=476367 km
+    3  x0=-0.29944039 z0=+0.05086978 vy0=-2.11885602 T=6.238817  lmax=2.3189e+00 nu2=+0.99996 rp=475229 km
+    4  x0=-0.29447961 z0=+0.06147297 vy0=-2.13748767 T=6.238647  lmax=2.3095e+00 nu2=+0.99994 rp=473649 km
+    5  x0=-0.28784823 z0=+0.07276155 vy0=-2.16290852 T=6.238413  lmax=2.2969e+00 nu2=+0.99992 rp=471529 km
+    6  x0=-0.27917937 z0=+0.08451373 vy0=-2.19708068 T=6.238093  lmax=2.2803e+00 nu2=+0.99988 rp=468732 km
+    7  x0=-0.26806951 z0=+0.09639764 vy0=-2.24255891 T=6.237656  lmax=2.2589e+00 nu2=+0.99984 rp=465109 km
+    8  x0=-0.25410988 z0=+0.10792193 vy0=-2.30267374 T=6.237061  lmax=2.2316e+00 nu2=+0.99977 rp=460489 km
+    9  x0=-0.23726877 z0=+0.11822700 vy0=-2.38023179 T=6.236265  lmax=2.1983e+00 nu2=+0.99968 rp=454822 km
+   10  x0=-0.22155914 z0=+0.12511399 vy0=-2.45838712 T=6.235432  lmax=2.1667e+00 nu2=+0.99959 rp=449442 km
+   11  x0=-0.20696806 z0=+0.12955576 vy0=-2.53692832 T=6.234566  lmax=2.1370e+00 nu2=+0.99950 rp=444366 km
+   12  x0=-0.19345202 z0=+0.13218182 vy0=-2.61573942 T=6.233670  lmax=2.1092e+00 nu2=+0.99940 rp=439596 km
+   13  x0=-0.18095377 z0=+0.13343096 vy0=-2.69474999 T=6.232746  lmax=2.0830e+00 nu2=+0.99930 rp=435131 km
+   14  x0=-0.16941013 z0=+0.13362406 vy0=-2.77391398 T=6.231796  lmax=2.0586e+00 nu2=+0.99920 rp=430962 km
+   15  x0=-0.15875612 z0=+0.13300338 vy0=-2.85319954 T=6.230824  lmax=2.0359e+00 nu2=+0.99910 rp=427081 km
+   16  x0=-0.14892728 z0=+0.13175580 vy0=-2.93258364 T=6.229831  lmax=2.0146e+00 nu2=+0.99899 rp=423472 km
+   17  x0=-0.13986118 z0=+0.13002768 vy0=-3.01204905 T=6.228820  lmax=1.9947e+00 nu2=+0.99888 rp=420124 km
+   18  x0=-0.13149820 z0=+0.12793472 vy0=-3.09158245 T=6.227791  lmax=1.9762e+00 nu2=+0.99877 rp=417025 km
+   19  x0=-0.12378210 z0=+0.12556905 vy0=-3.17117332 T=6.226748  lmax=1.9588e+00 nu2=+0.99866 rp=414152 km
+   20  x0=-0.11666022 z0=+0.12300426 vy0=-3.25081322 T=6.225691  lmax=1.9426e+00 nu2=+0.99855 rp=411500 km
+   21  x0=-0.11008360 z0=+0.12029931 vy0=-3.33049522 T=6.224623  lmax=1.9274e+00 nu2=+0.99844 rp=409050 km
+   22  x0=-0.10400694 z0=+0.11750142 vy0=-3.41021357 T=6.223544  lmax=1.9132e+00 nu2=+0.99833 rp=406789 km
+   23  x0=-0.09838849 z0=+0.11464836 vy0=-3.48996347 T=6.222456  lmax=1.8998e+00 nu2=+0.99821 rp=404703 km
+   24  x0=-0.09318990 z0=+0.11177031 vy0=-3.56974087 T=6.221359  lmax=1.8871e+00 nu2=+0.99810 rp=402781 km
+   25  x0=-0.08837603 z0=+0.10889121 vy0=-3.64954230 T=6.220256  lmax=1.8752e+00 nu2=+0.99798 rp=401010 km
+   26  x0=-0.08391472 z0=+0.10603003 vy0=-3.72936480 T=6.219146  lmax=1.8639e+00 nu2=+0.99786 rp=399378 km
+   27  x0=-0.07977660 z0=+0.10320163 vy0=-3.80920583 T=6.218030  lmax=1.8532e+00 nu2=+0.99775 rp=397876 km
+   28  x0=-0.07593489 z0=+0.10041752 vy0=-3.88906319 T=6.216910  lmax=1.8430e+00 nu2=+0.99763 rp=396492 km
+   29  x0=-0.07236516 z0=+0.09768654 vy0=-3.96893496 T=6.215786  lmax=1.8333e+00 nu2=+0.99751 rp=395219 km
+   30  x0=-0.06904512 z0=+0.09501530 vy0=-4.04881950 T=6.214657  lmax=1.8241e+00 nu2=+0.99739 rp=394046 km
+
+===== L1 vertical Lyapunov family =====
+    1  x0=0.83701420 z0=+0.00698830 vy0=-0.00007343 T=2.770210  lmax=3.3535e+03 nu2=+0.98329 rp=58004 km
+    2  x0=0.83727871 z0=+0.01338811 vy0=-0.00026954 T=2.772510  lmax=3.3346e+03 nu2=+0.98256 rp=57962 km
+    3  x0=0.83784859 z0=+0.02145383 vy0=-0.00069238 T=2.777485  lmax=3.2942e+03 nu2=+0.98098 rp=57873 km
+    4  x0=0.83890803 z0=+0.03135287 vy0=-0.00147968 T=2.786795  lmax=3.2203e+03 nu2=+0.97804 rp=57708 km
+    5  x0=0.84068055 z0=+0.04311087 vy0=-0.00280032 T=2.802559  lmax=3.1004e+03 nu2=+0.97310 rp=57434 km
+    6  x0=0.84340389 z0=+0.05662768 vy0=-0.00483772 T=2.827251  lmax=2.9248e+03 nu2=+0.96549 rp=57018 km
+    7  x0=0.84662109 z0=+0.06931947 vy0=-0.00725737 T=2.857189  lmax=2.7300e+03 nu2=+0.95647 rp=56535 km
+    8  x0=0.84997360 z0=+0.08049615 vy0=-0.00979317 T=2.889321  lmax=2.5407e+03 nu2=+0.94707 rp=56040 km
+    9  x0=0.85337181 z0=+0.09048963 vy0=-0.01237809 T=2.922925  lmax=2.3621e+03 nu2=+0.93758 rp=55550 km
+   10  x0=0.85676382 z0=+0.09954029 vy0=-0.01497240 T=2.957571  lmax=2.1962e+03 nu2=+0.92817 rp=55070 km
+   11  x0=0.86011829 z0=+0.10782465 vy0=-0.01755128 T=2.992990  lmax=2.0435e+03 nu2=+0.91899 rp=54604 km
+   12  x0=0.86341570 z0=+0.11547546 vy0=-0.02009853 T=3.029002  lmax=1.9035e+03 nu2=+0.91013 rp=54158 km
+  submitted L1 orbit: lmax = 3346.08246, T = 2.771112 (linear vertical period 2.769349)
+  distance to the vertical family (interpolated): 9.39e-05
+
+===== L3 vertical Lyapunov family =====
+    1  x0=-1.00503803 z0=+0.00699993 vy0=-0.00002455 T=6.249865  lmax=3.0395e+00 nu2=+0.99949 rp=766071 km
+    2  x0=-1.00497111 z0=+0.01349931 vy0=-0.00009130 T=6.249865  lmax=3.0394e+00 nu2=+0.99949 rp=766058 km
+    3  x0=-1.00482067 z0=+0.02194679 vy0=-0.00024133 T=6.249865  lmax=3.0393e+00 nu2=+0.99949 rp=766029 km
+    4  x0=-1.00451801 z0=+0.03292380 vy0=-0.00054319 T=6.249866  lmax=3.0390e+00 nu2=+0.99949 rp=765971 km
+    5  x0=-1.00394381 z0=+0.04718199 vy0=-0.00111586 T=6.249868  lmax=3.0385e+00 nu2=+0.99949 rp=765860 km
+    6  x0=-1.00289282 z0=+0.06568881 vy0=-0.00216406 T=6.249870  lmax=3.0375e+00 nu2=+0.99949 rp=765658 km
+    7  x0=-1.00137731 z0=+0.08557594 vy0=-0.00367555 T=6.249874  lmax=3.0361e+00 nu2=+0.99949 rp=765366 km
+    8  x0=-0.99946723 z0=+0.10539515 vy0=-0.00558055 T=6.249879  lmax=3.0343e+00 nu2=+0.99949 rp=764998 km
+    9  x0=-0.99716630 z0=+0.12513133 vy0=-0.00787538 T=6.249885  lmax=3.0322e+00 nu2=+0.99949 rp=764555 km
+   10  x0=-0.99447891 z0=+0.14476983 vy0=-0.01055564 T=6.249892  lmax=3.0297e+00 nu2=+0.99949 rp=764036 km
+   11  x0=-0.99141013 z0=+0.16429649 vy0=-0.01361627 T=6.249900  lmax=3.0268e+00 nu2=+0.99949 rp=763444 km
+   12  x0=-0.98796563 z0=+0.18369771 vy0=-0.01705164 T=6.249909  lmax=3.0236e+00 nu2=+0.99949 rp=762779 km
+  submitted L3 orbit: lmax = 3.03909, T = 6.249866 (linear vertical period 6.249865)
+  distance to the vertical family (interpolated): 1.67e-05
+
+===== Richardson (1980) seeds =====
+  L1 Az= 8000 km: Newton iters 6, |seed-corrected| = 1.35e-03, Ax = 6375 km
+  L1 Az=15000 km: Newton iters 6, |seed-corrected| = 8.21e-04, Ax = 7357 km
+  L1 Az=25000 km: Newton iters 7, |seed-corrected| = 3.76e-03, Ax = 9363 km
+  L2 Az= 8000 km: Newton iters 5, |seed-corrected| = 4.21e-03, Ax = 11828 km
+  L2 Az=15000 km: Newton iters 5, |seed-corrected| = 3.24e-03, Ax = 12776 km
+  L2 Az=25000 km: Newton iters 6, |seed-corrected| = 7.18e-03, Ax = 14871 km
+
+Total time 0.3 min
+Saved data/families.mat
+######## main_01_orbit_families done in 0.5 min ########
+
+
+######## main_02_perturbed_orbits ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+
+===== L1 halo =====
+ # 1 lmax0 = 2312.6675   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.01e-02 -1.01e-02 +2.64e-05 +1.93e-06 -4.54e-09 -1.01e-02 
+     submitted-method change : -9.49e-01 -9.50e-01 -1.45e-02 +7.25e-05 +2.17e-06 -9.50e-01 
+     drift of unperturbed IC (km):     37612     37530      1226         6         0     37584 
+ # 2 lmax0 = 1615.7207   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.36e-03 -7.32e-03 +2.01e-05 +1.51e-06 -3.55e-09 -7.34e-03 
+     submitted-method change : -9.17e-01 -9.17e-01 -8.71e-03 +2.78e-05 +1.27e-06 -9.17e-01 
+     drift of unperturbed IC (km):     81962     81616       960         3         0     81841 
+ # 3 lmax0 = 770.9265   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -9.27e-04 -9.32e-04 +5.13e-06 +7.90e-07 -1.23e-09 -9.21e-04 
+     submitted-method change : -7.40e-01 -7.37e-01 -2.28e-03 +2.26e-06 +3.18e-07 -7.39e-01 
+     drift of unperturbed IC (km):    113648    113307       571         1         0    113527 
+ # 4 lmax0 = 97.6642   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.20e-02 +2.19e-02 -5.60e-05 -1.32e-06 +9.05e-09 +2.20e-02 
+     submitted-method change : -4.56e-01 -4.53e-01 +9.87e-04 +5.66e-07 -1.32e-07 -4.55e-01 
+     drift of unperturbed IC (km):     41974     41762       118         0         0     41900 
+ # 5 lmax0 = 35.0619   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +3.77e-02 +3.76e-02 -1.12e-04 -3.90e-06 +1.98e-08 +3.76e-02 
+     submitted-method change : -2.76e-01 -2.74e-01 +7.34e-04 +1.41e-07 -9.58e-08 -2.75e-01 
+     drift of unperturbed IC (km):     18759     18655        49         0         0     18723 
+ # 6 lmax0 = 11.0142   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +7.59e-02 +7.57e-02 -2.63e-04 -1.40e-05 +5.00e-08 +7.57e-02 
+     submitted-method change : -1.08e-01 -1.08e-01 +3.44e-04 -3.67e-06 -4.47e-08 -1.08e-01 
+     drift of unperturbed IC (km):      7779      7735        20         0         0      7763 
+ # 7 lmax0 = 4.5886   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +1.51e-01 +1.50e-01 -5.47e-04 -3.92e-05 +1.05e-07 +1.50e-01 
+     submitted-method change : +2.18e-01 +2.18e-01 -9.32e-04 -2.28e-05 +1.12e-07 +2.18e-01 
+     drift of unperturbed IC (km):      5748      5713        14         0         0      5735 
+ # 8 lmax0 = 1.0000   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.61e-06 +7.59e-05 -1.31e-05 -8.70e-07 -8.07e-10 +7.89e-05 
+     submitted-method change : +2.07e+00 +2.06e+00 -1.31e-05 -1.31e-05 +9.87e-04 +2.07e+00 
+     drift of unperturbed IC (km):      5425      5389        12         0         0      5413 
+ # 9 lmax0 = 2.4975   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.94e-01 -1.93e-01 +6.11e-04 +8.72e-05 -1.08e-07 -1.93e-01 
+     submitted-method change : +4.75e-01 +4.72e-01 -1.24e-03 -7.03e-06 +1.43e-07 +4.74e-01 
+     drift of unperturbed IC (km):      5569      5531        12         0         0      5556 
+ #10 lmax0 = 4.0730   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -4.24e-02 -4.23e-02 +1.24e-04 +6.64e-05 -2.27e-08 -4.22e-02 
+     submitted-method change : +1.59e-01 +1.58e-01 -3.53e-04 +1.71e-05 +3.70e-08 +1.59e-01 
+     drift of unperturbed IC (km):      5780      5740        12         1         0      5767 
+ #11 lmax0 = 4.7721   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +5.02e-03 +4.93e-03 +3.08e-07 +1.64e-04 -4.15e-09 +5.16e-03 
+     submitted-method change : +1.09e-01 +1.08e-01 -2.24e-04 +1.21e-04 +2.10e-08 +1.09e-01 
+     drift of unperturbed IC (km):      6492      6446        13         3         0      6478 
+ #12 lmax0 = 5.4872   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +9.27e-03 +9.13e-03 -1.77e-06 +1.31e-03 -3.92e-09 +1.01e-02 
+     submitted-method change : +1.33e-01 +1.32e-01 -2.81e-04 +1.16e-03 +2.58e-08 +1.34e-01 
+     drift of unperturbed IC (km):      9533      9465        20        17         0      9517 
+
+===== L2 halo =====
+ # 1 lmax0 = 1199.1282   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +4.99e-02 +4.94e-02 -7.85e-05 +2.04e-06 +5.13e-09 +4.98e-02 
+     submitted-method change : -9.77e-01 -9.76e-01 +1.84e-02 +5.04e-05 -1.32e-06 -9.76e-01 
+     drift of unperturbed IC (km):    285271    283963      1223         3         0    285033 
+ # 2 lmax0 = 739.3188   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +3.44e-02 +3.41e-02 -5.61e-05 +1.43e-06 +3.64e-09 +3.44e-02 
+     submitted-method change : -9.45e-01 -9.44e-01 +9.72e-03 +1.33e-05 -7.14e-07 -9.45e-01 
+     drift of unperturbed IC (km):    249246    248006       842         1         0    249016 
+ # 3 lmax0 = 283.7779   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.18e-03 -5.11e-03 +5.14e-06 +3.70e-07 -6.44e-10 -5.17e-03 
+     submitted-method change : -7.71e-01 -7.67e-01 +2.23e-03 -1.07e-06 -1.72e-07 -7.70e-01 
+     drift of unperturbed IC (km):    174227    173133       392         0         0    174013 
+ # 4 lmax0 = 77.6469   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.01e-01 -9.98e-02 +1.63e-04 -1.79e-06 -1.20e-08 -1.01e-01 
+     submitted-method change : -1.91e-01 -1.87e-01 -2.25e-04 -1.42e-06 +1.62e-08 -1.90e-01 
+     drift of unperturbed IC (km):     81973     81274       133         0         0     81829 
+ # 5 lmax0 = 32.9087   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -2.46e-01 -2.44e-01 +4.03e-04 -5.52e-06 -2.96e-08 -2.45e-01 
+     submitted-method change : +1.40e-01 +1.40e-01 -4.22e-04 -2.01e-06 +3.26e-08 +1.40e-01 
+     drift of unperturbed IC (km):     42521     42122        64         0         0     42436 
+ # 6 lmax0 = 10.2534   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change:       NaN       NaN +1.54e-03 -2.80e-05 -1.13e-07       NaN 
+     submitted-method change : +9.25e-02 +9.13e-02 -1.06e-04 -8.61e-06 +6.97e-09 +9.23e-02 
+     drift of unperturbed IC (km):     18191     18017        28         0         0     18154 
+ # 7 lmax0 = 2.8414   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change:       NaN       NaN +1.28e-02 -3.05e-04 -9.55e-07       NaN 
+     submitted-method change : +7.11e-01 +7.05e-01 +6.08e-03 -1.21e-04 -5.23e-07 +7.10e-01 
+     drift of unperturbed IC (km):     10676     10578        17         0         0     10655 
+ # 8 lmax0 = 1.0000   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change:       NaN       NaN -4.79e-07 -9.65e-07 -3.71e-07       NaN 
+     submitted-method change : +1.36e+00 +1.35e+00 +5.54e-02 -1.00e-05 -1.00e-05 +1.36e+00 
+     drift of unperturbed IC (km):      6708      6650        12         0         0      6695 
+ # 9 lmax0 = 2.5943   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change:       NaN       NaN +8.24e-04 -3.69e-05 -6.58e-08       NaN 
+     submitted-method change : -3.47e-01 -3.43e-01 +4.32e-04 +4.99e-06 -3.97e-08 -3.46e-01 
+     drift of unperturbed IC (km):      5397      5353        10         1         0      5387 
+ #10 lmax0 = 3.0438   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.39e-02 -6.26e-02 +1.05e-07 +3.47e-05 -2.18e-09 -6.36e-02 
+     submitted-method change : -3.91e-02 -3.88e-02 +6.34e-05 +2.99e-05 -8.09e-09 -3.90e-02 
+     drift of unperturbed IC (km):      4103      4070         8         1         0      4095 
+ #11 lmax0 = 2.6546   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +7.81e-02 +7.76e-02 -1.57e-04 +1.59e-04 +1.05e-08 +7.81e-02 
+     submitted-method change : +7.14e-03 +7.06e-03 -4.55e-06 +9.52e-05 -2.63e-09 +7.23e-03 
+     drift of unperturbed IC (km):      3190      3165         6         3         0      3185 
+ #12 lmax0 = 1.3374   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.81e-01 +2.79e-01 -5.72e-04 +3.07e-03 +4.18e-08 +2.81e-01 
+     submitted-method change : +7.28e-02 +7.21e-02 -1.00e-04 +1.87e-03 -6.61e-10 +7.40e-02 
+     drift of unperturbed IC (km):      2047      2031         4        13         0      2047 
+
+===== L3 halo =====
+ # 1 lmax0 = 2.3346   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +6.41e-01 +6.48e-01 +8.87e-04 -3.24e-09 -2.34e-08 +6.41e-01 
+     submitted-method change : +2.08e+02 +2.08e+02 +6.77e-01 -1.48e-07 -2.61e-04 +2.09e+02 
+     drift of unperturbed IC (km):     84150     83929       193         0         0     84331 
+ # 2 lmax0 = 2.2589   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +6.37e-01 +6.44e-01 +8.24e-04 +1.52e-09 -1.60e-08 +6.38e-01 
+     submitted-method change : +2.84e+02 +2.84e+02 +9.52e-01 -6.19e-08 -4.18e-04 +2.85e+02 
+     drift of unperturbed IC (km):     99181     99225       201         0         0     99358 
+ # 3 lmax0 = 2.0830   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +7.05e-01 +7.12e-01 -8.20e-04 +1.30e-08 +1.93e-08 +7.06e-01 
+     submitted-method change : +5.20e+02 +5.19e+02 +2.50e+00 +1.41e-06 -1.66e-03 +5.20e+02 
+     drift of unperturbed IC (km):    137760    138273       219         0         0    137915 
+ # 4 lmax0 = 1.9762   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.53e-02 -7.94e-02 +1.14e-03 -3.14e-09 -6.41e-08 -7.45e-02 
+     submitted-method change : +7.31e+02 +7.28e+02 +5.55e+00 +7.45e-06 -5.28e-03 +7.31e+02 
+     drift of unperturbed IC (km):    163083    163746       231         0         0    163216 
+ # 5 lmax0 = 1.8871   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.63e-02 -7.05e-02 +9.32e-04 +9.45e-08 -1.17e-07 -6.56e-02 
+     submitted-method change : +1.05e+03 +1.05e+03 +1.36e+01 +3.30e-05 -1.94e-02 +1.05e+03 
+     drift of unperturbed IC (km):    184357    185059       241         0         0    184469 
+ # 6 lmax0 = 1.8241   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.55e-02 -6.97e-02 +8.35e-04 +1.39e-08 -2.25e-07 -6.48e-02 
+     submitted-method change : +1.50e+03 +1.50e+03 +3.09e+01 +1.10e-04 -6.53e-02 +1.50e+03 
+     drift of unperturbed IC (km):    198673    199356       248         0         0    198769 
+
+===== L1 vertical =====
+ # 1 lmax0 = 3353.5220   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.60e-03 -7.56e-03 +1.98e-05 -6.77e-07 -3.37e-09 -7.58e-03 
+     submitted-method change : -8.84e-01 -8.85e-01 -2.78e-02 +1.94e-04 +4.12e-06 -8.85e-01 
+     drift of unperturbed IC (km):     37242     36933      1622        11         0     37128 
+ # 2 lmax0 = 3100.4272   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.99e-03 -6.95e-03 +1.84e-05 -7.87e-07 -3.23e-09 -6.97e-03 
+     submitted-method change : -8.73e-01 -8.74e-01 -2.57e-02 +1.31e-04 +3.76e-06 -8.73e-01 
+     drift of unperturbed IC (km):     38882     38604      1589         8         0     38781 
+ # 3 lmax0 = 2540.7411   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.11e-03 -5.08e-03 +1.45e-05 -1.01e-06 -2.70e-09 -5.10e-03 
+     submitted-method change : -8.33e-01 -8.34e-01 -2.09e-02 +3.21e-05 +2.94e-06 -8.33e-01 
+     drift of unperturbed IC (km):     43265     43137      1511         2         0     43220 
+ # 4 lmax0 = 1903.5097   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.44e-03 -1.45e-03 +7.09e-06 -1.21e-06 -1.85e-09 -1.44e-03 
+     submitted-method change : -9.92e-01 -9.94e-01 -1.50e-02 -2.21e-05 +2.00e-06 -9.93e-01 
+     drift of unperturbed IC (km):     66823     67121      1413         2         0     66925 
+
+===== L3 vertical =====
+ # 1 lmax0 = 3.0395   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.99e-01 +9.09e-01 +1.10e-03 -1.50e-10 +1.22e-10 +9.01e-01 
+     submitted-method change : +6.23e-01 +6.57e-01 -4.11e-03 +1.04e-09 -2.56e-07 +6.31e-01 
+     drift of unperturbed IC (km):     76907     77656       120         0         0     77075 
+ # 2 lmax0 = 3.0385   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.98e-01 +9.08e-01 +1.10e-03 -1.22e-10 +1.52e-10 +9.00e-01 
+     submitted-method change : +6.19e-01 +6.53e-01 -4.11e-03 +1.04e-09 -2.57e-07 +6.27e-01 
+     drift of unperturbed IC (km):     76812     77558       120         0         0     76979 
+ # 3 lmax0 = 3.0343   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.95e-01 +9.05e-01 +1.10e-03 -1.23e-10 +1.50e-10 +8.96e-01 
+     submitted-method change : +6.03e-01 +6.37e-01 -4.12e-03 +1.04e-09 -2.57e-07 +6.11e-01 
+     drift of unperturbed IC (km):     76421     77159       120         0         0     76588 
+ # 4 lmax0 = 3.0236   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.86e-01 +8.96e-01 +1.10e-03 -1.22e-10 +1.45e-10 +8.88e-01 
+     submitted-method change : +5.63e-01 +5.95e-01 -4.13e-03 +1.04e-09 -2.57e-07 +5.71e-01 
+     drift of unperturbed IC (km):     75420     76137       120         0         0     75587 
+
+===== Submitted orbits =====
+ # 1 lmax0 = 3346.0825   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.58e-03 -7.54e-03 +1.97e-05 -6.81e-07 -3.40e-09 -7.56e-03 
+     submitted-method change : -8.84e-01 -8.85e-01 -2.78e-02 +1.92e-04 +4.11e-06 -8.84e-01 
+     drift of unperturbed IC (km):     37289     36982      1621        11         0     37176 
+ # 2 lmax0 = 1176.0663   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +4.93e-02 +4.88e-02 -7.77e-05 +2.01e-06 +5.07e-09 +4.92e-02 
+     submitted-method change : -9.76e-01 -9.75e-01 +1.79e-02 +4.79e-05 -1.29e-06 -9.76e-01 
+     drift of unperturbed IC (km):    283875    282570      1205         3         0    283638 
+ # 3 lmax0 = 3.0391   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.99e-01 +9.09e-01 +1.10e-03 -1.23e-10 +1.50e-10 +9.00e-01 
+     submitted-method change : +6.22e-01 +6.55e-01 -4.11e-03 +1.04e-09 -2.56e-07 +6.29e-01 
+     drift of unperturbed IC (km):     76870     77618       120         0         0     77038 
+
+Total time 17.0 min
+Saved data/perturbed.mat
+[Warning: Exported image displays axes toolbar. To remove axes toolbar from image, export again.] 
+######## main_02_perturbed_orbits done in 17.2 min ########
+
+
+######## main_03_bicircular ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+Synodic period 6.791194 TU = 29.491 d
+    5:2 theta0=  0 deg      FAILED  (eps reached 0.000, 7 steps)
+L1 halo 5:2  th0=   0      | FAILED (eps reached 0.00)
+    5:2 theta0=  0 deg srp  FAILED  (eps reached 0.000, 0 steps)
+L1 halo 5:2  th0=   0 srp  | FAILED (eps reached 0.00)
+    5:2 theta0=180 deg      FAILED  (eps reached 0.000, 7 steps)
+L1 halo 5:2  th0= 180      | FAILED (eps reached 0.00)
+    5:2 theta0=180 deg srp  FAILED  (eps reached 0.000, 0 steps)
+L1 halo 5:2  th0= 180 srp  | FAILED (eps reached 0.00)
+    3:1 theta0=  0 deg      FAILED  (eps reached 0.145, 26 steps)
+L1 halo 3:1  th0=   0      | FAILED (eps reached 0.15)
+    3:1 theta0=  0 deg srp  FAILED  (eps reached 0.143, 22 steps)
+L1 halo 3:1  th0=   0 srp  | FAILED (eps reached 0.14)
+    3:1 theta0=180 deg      FAILED  (eps reached 0.145, 22 steps)
+L1 halo 3:1  th0= 180      | FAILED (eps reached 0.15)
+    3:1 theta0=180 deg srp  converged  (eps reached 1.000, 24 steps)
+L1 halo 3:1  th0= 180 srp  | rho_max CR3BP     2.3030  per-rev BCR4BP     6.8518  rate +130.70%  rp  20041 ->  40780 km | checks 1e-12 1e-13
+    2:1 theta0=  0 deg      converged  (eps reached 1.000, 22 steps)
+L2 halo 2:1  th0=   0      | rho_max CR3BP  1010.3944  per-rev BCR4BP   905.0297  rate   -1.59%  rp  49350 ->  50539 km | checks 2e-09 1e-10
+    2:1 theta0=  0 deg srp  converged  (eps reached 1.000, 0 steps)
+L2 halo 2:1  th0=   0 srp  | rho_max CR3BP  1010.3944  per-rev BCR4BP   905.0307  rate   -1.59%  rp  49350 ->  50539 km | checks 8e-10 7e-10
+    2:1 theta0=180 deg      converged  (eps reached 1.000, 22 steps)
+L2 halo 2:1  th0= 180      | rho_max CR3BP  1010.3944  per-rev BCR4BP   905.0297  rate   -1.59%  rp  49350 ->  50539 km | checks 2e-09 3e-10
+    2:1 theta0=180 deg srp  converged  (eps reached 1.000, 0 steps)
+L2 halo 2:1  th0= 180 srp  | rho_max CR3BP  1010.3944  per-rev BCR4BP   905.0307  rate   -1.59%  rp  49350 ->  50539 km | checks 2e-09 3e-10
+    5:2 theta0=  0 deg      converged  (eps reached 1.000, 20 steps)
+L2 halo 5:2  th0=   0      | rho_max CR3BP    18.0778  per-rev BCR4BP     6.1771  rate  -37.10%  rp  24432 ->  16560 km | checks 4e-11 2e-12
+    5:2 theta0=  0 deg srp  converged  (eps reached 1.000, 0 steps)
+L2 halo 5:2  th0=   0 srp  | rho_max CR3BP    18.0778  per-rev BCR4BP     6.1795  rate  -37.08%  rp  24432 ->  16552 km | checks 4e-11 9e-12
+    5:2 theta0=180 deg      converged  (eps reached 1.000, 62 steps)
+L2 halo 5:2  th0= 180      | rho_max CR3BP    18.0778  per-rev BCR4BP    19.4974  rate   +2.61%  rp  24432 ->  21757 km | checks 4e-09 5e-10
+    5:2 theta0=180 deg srp  converged  (eps reached 1.000, 0 steps)
+L2 halo 5:2  th0= 180 srp  | rho_max CR3BP    18.0778  per-rev BCR4BP    19.4969  rate   +2.61%  rp  24432 ->  21762 km | checks 6e-08 5e-10
+    9:2 theta0=  0 deg      FAILED  (eps reached 0.000, 0 steps)
+L2 NRHO 9:2  th0=   0      | FAILED (eps reached 0.00)
+    9:2 theta0=  0 deg srp  converged  (eps reached 1.000, 19 steps)
+L2 NRHO 9:2  th0=   0 srp  | rho_max CR3BP     2.1783  per-rev BCR4BP     2.1952  rate   +0.99%  rp   3225 ->   3201 km | checks 5e-11 2e-13
+    9:2 theta0=180 deg      FAILED  (eps reached 0.000, 0 steps)
+L2 NRHO 9:2  th0= 180      | FAILED (eps reached 0.00)
+    9:2 theta0=180 deg srp  converged  (eps reached 1.000, 22 steps)
+L2 NRHO 9:2  th0= 180 srp  | rho_max CR3BP     2.1783  per-rev BCR4BP     2.1952  rate   +0.99%  rp   3225 ->   3197 km | checks 3e-11 0e+00
+Part A time 22.4 min
+L1 halo (Az~10,000 km)       FTLE(1 month) CR3BP 2.9123 | BCR4BP+SRP min 2.9011 max 2.9172 (-0.4% .. +0.2%) | max dev 9594 km | converged 12/12
+L1 halo (Az~40,000 km)       FTLE(1 month) CR3BP 2.3233 | BCR4BP+SRP min 2.3134 max 2.3298 (-0.4% .. +0.3%) | max dev 15154 km | converged 12/12
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('propagate>@(tt,yy)dyn_rhs(tt,yy,P)', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\functions\propagate.m', 15)" style="font-weight:bold">propagate>@(tt,yy)dyn_rhs(tt,yy,P)</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\functions\propagate.m',15,0)">line 15</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('ode113', 'C:\Program Files\MATLAB\R2025b\toolbox\matlab\funfun\ode113.m', 478)" style="font-weight:bold">ode113</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\matlab\funfun\ode113.m',478,0)">line 478</a>)
+    yp = ode(t,y,odeArgs{:});
+         ^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('propagate', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\functions\propagate.m', 15)" style="font-weight:bold">propagate</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\functions\propagate.m',15,0)">line 15</a>)
+    [t, Y] = ode113(@(tt,yy) dyn_rhs(tt, yy, P), [t0 tf], Y0, opts);
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('ms_follow>defects', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\functions\ms_follow.m', 60)" style="font-weight:bold">ms_follow>defects</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\functions\ms_follow.m',60,0)">line 60</a>)
+    [Xf, Pk] = propagate(z(6*k-5:6*k), tk(k), tk(k+1), P, true);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('ms_follow', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\functions\ms_follow.m', 29)" style="font-weight:bold">ms_follow</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\functions\ms_follow.m',29,0)">line 29</a>)
+    [F, DF] = defects(z, tk, P1, n);
+              ^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('main_03_bicircular', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\src\main_03_bicircular.m', 74)" style="font-weight:bold">main_03_bicircular</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\src\main_03_bicircular.m',74,0)">line 74</a>)
+    end
+    ^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', 'C:\Program Files\MATLAB\R2025b\toolbox\matlab\lang\run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\matlab\lang\run.m',112,0)">line 112</a>)
+evalin('caller', strcat(scriptStem, ';'));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_all_analysis>run_stage', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m', 27)" style="font-weight:bold">run_all_analysis>run_stage</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m',27,0)">line 27</a>)
+run(file);
+^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_all_analysis', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m', 18)" style="font-weight:bold">run_all_analysis</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m',18,0)">line 18</a>)
+    run_stage(fullfile(root, 'src', [stages{k} '.m']));   % own workspace
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+matlab.internal.addons.launchers.showExplorer('AddOns')
+matlab.internal.addons.launchers.showExplorer('AddOns')
+-clc
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('clc')" style="font-weight:bold">clc</a>
+Too many output arguments.
+} 
+clc
+cd('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT')
+run_all_analysis(2)
+
+
+######## main_02_perturbed_orbits ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+
+===== L1 halo =====
+ # 1 lmax0 = 2312.6675   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.01e-02 -1.01e-02 +2.64e-05 +1.93e-06 -4.54e-09 -1.01e-02 
+     submitted-method change : -9.49e-01 -9.50e-01 -1.45e-02 +7.25e-05 +2.17e-06 -9.50e-01 
+     drift of unperturbed IC (km):     37612     37530      1226         6         0     37584 
+ # 2 lmax0 = 1615.7207   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.36e-03 -7.32e-03 +2.01e-05 +1.51e-06 -3.55e-09 -7.34e-03 
+     submitted-method change : -9.17e-01 -9.17e-01 -8.71e-03 +2.78e-05 +1.27e-06 -9.17e-01 
+     drift of unperturbed IC (km):     81962     81616       960         3         0     81841 
+ # 3 lmax0 = 770.9265   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -9.27e-04 -9.32e-04 +5.13e-06 +7.90e-07 -1.23e-09 -9.21e-04 
+     submitted-method change : -7.40e-01 -7.37e-01 -2.28e-03 +2.26e-06 +3.18e-07 -7.39e-01 
+     drift of unperturbed IC (km):    113648    113307       571         1         0    113527 
+ # 4 lmax0 = 97.6642   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.20e-02 +2.19e-02 -5.60e-05 -1.32e-06 +9.05e-09 +2.20e-02 
+     submitted-method change : -4.56e-01 -4.53e-01 +9.87e-04 +5.66e-07 -1.32e-07 -4.55e-01 
+     drift of unperturbed IC (km):     41974     41762       118         0         0     41900 
+ # 5 lmax0 = 35.0619   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +3.77e-02 +3.76e-02 -1.12e-04 -3.90e-06 +1.98e-08 +3.76e-02 
+     submitted-method change : -2.76e-01 -2.74e-01 +7.34e-04 +1.41e-07 -9.58e-08 -2.75e-01 
+     drift of unperturbed IC (km):     18759     18655        49         0         0     18723 
+ # 6 lmax0 = 11.0142   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +7.59e-02 +7.57e-02 -2.63e-04 -1.40e-05 +5.00e-08 +7.57e-02 
+     submitted-method change : -1.08e-01 -1.08e-01 +3.44e-04 -3.67e-06 -4.47e-08 -1.08e-01 
+     drift of unperturbed IC (km):      7779      7735        20         0         0      7763 
+ # 7 lmax0 = 4.5886   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +1.51e-01 +1.50e-01 -5.47e-04 -3.92e-05 +1.05e-07 +1.50e-01 
+     submitted-method change : +2.18e-01 +2.18e-01 -9.32e-04 -2.28e-05 +1.12e-07 +2.18e-01 
+     drift of unperturbed IC (km):      5748      5713        14         0         0      5735 
+ # 8 lmax0 = 1.0000   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.61e-06 +7.59e-05 -1.31e-05 -8.70e-07 -8.07e-10 +7.89e-05 
+     submitted-method change : +2.07e+00 +2.06e+00 -1.31e-05 -1.31e-05 +9.87e-04 +2.07e+00 
+     drift of unperturbed IC (km):      5425      5389        12         0         0      5413 
+ # 9 lmax0 = 2.4975   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.94e-01 -1.93e-01 +6.11e-04 +8.72e-05 -1.08e-07 -1.93e-01 
+     submitted-method change : +4.75e-01 +4.72e-01 -1.24e-03 -7.03e-06 +1.43e-07 +4.74e-01 
+     drift of unperturbed IC (km):      5569      5531        12         0         0      5556 
+ #10 lmax0 = 4.0730   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -4.24e-02 -4.23e-02 +1.24e-04 +6.64e-05 -2.27e-08 -4.22e-02 
+     submitted-method change : +1.59e-01 +1.58e-01 -3.53e-04 +1.71e-05 +3.70e-08 +1.59e-01 
+     drift of unperturbed IC (km):      5780      5740        12         1         0      5767 
+ #11 lmax0 = 4.7721   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +5.02e-03 +4.93e-03 +3.08e-07 +1.64e-04 -4.15e-09 +5.16e-03 
+     submitted-method change : +1.09e-01 +1.08e-01 -2.24e-04 +1.21e-04 +2.10e-08 +1.09e-01 
+     drift of unperturbed IC (km):      6492      6446        13         3         0      6478 
+ #12 lmax0 = 5.4872   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +9.27e-03 +9.13e-03 -1.77e-06 +1.31e-03 -3.92e-09 +1.01e-02 
+     submitted-method change : +1.33e-01 +1.32e-01 -2.81e-04 +1.16e-03 +2.58e-08 +1.34e-01 
+     drift of unperturbed IC (km):      9533      9465        20        17         0      9517 
+
+===== L2 halo =====
+ # 1 lmax0 = 1199.1282   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +4.99e-02 +4.94e-02 -7.85e-05 +2.04e-06 +5.13e-09 +4.98e-02 
+     submitted-method change : -9.77e-01 -9.76e-01 +1.84e-02 +5.04e-05 -1.32e-06 -9.76e-01 
+     drift of unperturbed IC (km):    285271    283963      1223         3         0    285033 
+ # 2 lmax0 = 739.3188   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +3.44e-02 +3.41e-02 -5.61e-05 +1.43e-06 +3.64e-09 +3.44e-02 
+     submitted-method change : -9.45e-01 -9.44e-01 +9.72e-03 +1.33e-05 -7.14e-07 -9.45e-01 
+     drift of unperturbed IC (km):    249246    248006       842         1         0    249016 
+ # 3 lmax0 = 283.7779   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.18e-03 -5.11e-03 +5.14e-06 +3.70e-07 -6.44e-10 -5.17e-03 
+     submitted-method change : -7.71e-01 -7.67e-01 +2.23e-03 -1.07e-06 -1.72e-07 -7.70e-01 
+     drift of unperturbed IC (km):    174227    173133       392         0         0    174013 
+ # 4 lmax0 = 77.6469   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.01e-01 -9.98e-02 +1.63e-04 -1.79e-06 -1.20e-08 -1.01e-01 
+     submitted-method change : -1.91e-01 -1.87e-01 -2.25e-04 -1.42e-06 +1.62e-08 -1.90e-01 
+     drift of unperturbed IC (km):     81973     81274       133         0         0     81829 
+ # 5 lmax0 = 32.9087   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.31e-01 +2.29e-01 +4.03e-04 -5.52e-06 -2.96e-08 +2.31e-01 
+     submitted-method change : +1.40e-01 +1.40e-01 -4.22e-04 -2.01e-06 +3.26e-08 +1.40e-01 
+     drift of unperturbed IC (km):     42521     42122        64         0         0     42436 
+ # 6 lmax0 = 10.2534   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.65e-01 +2.63e-01 +1.54e-03 -2.80e-05 -1.13e-07 +2.65e-01 
+     submitted-method change : +9.25e-02 +9.13e-02 -1.06e-04 -8.61e-06 +6.97e-09 +9.23e-02 
+     drift of unperturbed IC (km):     18191     18017        28         0         0     18154 
+ # 7 lmax0 = 2.8414   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +4.61e-01 +4.57e-01 +1.28e-02 -3.05e-04 -9.55e-07 +4.60e-01 
+     submitted-method change : +7.11e-01 +7.05e-01 +6.08e-03 -1.21e-04 -5.23e-07 +7.10e-01 
+     drift of unperturbed IC (km):     10676     10578        17         0         0     10655 
+ # 8 lmax0 = 1.0000   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -2.59e-06 +2.09e+00 -4.79e-07 -9.65e-07 -3.71e-07 +4.60e-07 
+     submitted-method change : +1.36e+00 +1.35e+00 +5.54e-02 -1.00e-05 -1.00e-05 +1.36e+00 
+     drift of unperturbed IC (km):      6708      6650        12         0         0      6695 
+ # 9 lmax0 = 2.5943   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.91e-02 -5.87e-02 +8.24e-04 -3.69e-05 -6.58e-08 -5.89e-02 
+     submitted-method change : -3.47e-01 -3.43e-01 +4.32e-04 +4.99e-06 -3.97e-08 -3.46e-01 
+     drift of unperturbed IC (km):      5397      5353        10         1         0      5387 
+ #10 lmax0 = 3.0438   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.39e-02 -6.26e-02 +1.05e-07 +3.47e-05 -2.18e-09 -6.36e-02 
+     submitted-method change : -3.91e-02 -3.88e-02 +6.34e-05 +2.99e-05 -8.09e-09 -3.90e-02 
+     drift of unperturbed IC (km):      4103      4070         8         1         0      4095 
+ #11 lmax0 = 2.6546   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +7.81e-02 +7.76e-02 -1.57e-04 +1.59e-04 +1.05e-08 +7.81e-02 
+     submitted-method change : +7.14e-03 +7.06e-03 -4.55e-06 +9.52e-05 -2.63e-09 +7.23e-03 
+     drift of unperturbed IC (km):      3190      3165         6         3         0      3185 
+ #12 lmax0 = 1.3374   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.81e-01 +2.79e-01 -5.72e-04 +3.07e-03 +4.18e-08 +2.81e-01 
+     submitted-method change : +7.28e-02 +7.21e-02 -1.00e-04 +1.87e-03 -6.61e-10 +7.40e-02 
+     drift of unperturbed IC (km):      2047      2031         4        13         0      2047 
+
+===== L3 halo =====
+ # 1 lmax0 = 2.3346   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +6.41e-01 +6.48e-01 +8.87e-04 -3.24e-09 -2.34e-08 +6.41e-01 
+     submitted-method change : +2.08e+02 +2.08e+02 +6.77e-01 -1.48e-07 -2.61e-04 +2.09e+02 
+     drift of unperturbed IC (km):     84150     83929       193         0         0     84331 
+ # 2 lmax0 = 2.2589   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +6.37e-01 +6.44e-01 +8.24e-04 +1.52e-09 -1.60e-08 +6.38e-01 
+     submitted-method change : +2.84e+02 +2.84e+02 +9.52e-01 -6.19e-08 -4.18e-04 +2.85e+02 
+     drift of unperturbed IC (km):     99181     99225       201         0         0     99358 
+ # 3 lmax0 = 2.0830   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +7.05e-01 +7.12e-01 -8.20e-04 +1.30e-08 +1.93e-08 +7.06e-01 
+     submitted-method change : +5.20e+02 +5.19e+02 +2.50e+00 +1.41e-06 -1.66e-03 +5.20e+02 
+     drift of unperturbed IC (km):    137760    138273       219         0         0    137915 
+ # 4 lmax0 = 1.9762   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.53e-02 -7.94e-02 +1.14e-03 -3.14e-09 -6.41e-08 -7.45e-02 
+     submitted-method change : +7.31e+02 +7.28e+02 +5.55e+00 +7.45e-06 -5.28e-03 +7.31e+02 
+     drift of unperturbed IC (km):    163083    163746       231         0         0    163216 
+ # 5 lmax0 = 1.8871   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.63e-02 -7.05e-02 +9.32e-04 +9.45e-08 -1.17e-07 -6.56e-02 
+     submitted-method change : +1.05e+03 +1.05e+03 +1.36e+01 +3.30e-05 -1.94e-02 +1.05e+03 
+     drift of unperturbed IC (km):    184357    185059       241         0         0    184469 
+ # 6 lmax0 = 1.8241   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.55e-02 -6.97e-02 +8.35e-04 +1.39e-08 -2.25e-07 -6.48e-02 
+     submitted-method change : +1.50e+03 +1.50e+03 +3.09e+01 +1.10e-04 -6.53e-02 +1.50e+03 
+     drift of unperturbed IC (km):    198673    199356       248         0         0    198769 
+
+===== L1 vertical =====
+ # 1 lmax0 = 3353.5220   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.60e-03 -7.56e-03 +1.98e-05 -6.77e-07 -3.37e-09 -7.58e-03 
+     submitted-method change : -8.84e-01 -8.85e-01 -2.78e-02 +1.94e-04 +4.12e-06 -8.85e-01 
+     drift of unperturbed IC (km):     37242     36933      1622        11         0     37128 
+ # 2 lmax0 = 3100.4272   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.99e-03 -6.95e-03 +1.84e-05 -7.87e-07 -3.23e-09 -6.97e-03 
+     submitted-method change : -8.73e-01 -8.74e-01 -2.57e-02 +1.31e-04 +3.76e-06 -8.73e-01 
+     drift of unperturbed IC (km):     38882     38604      1589         8         0     38781 
+ # 3 lmax0 = 2540.7411   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.11e-03 -5.08e-03 +1.45e-05 -1.01e-06 -2.70e-09 -5.10e-03 
+     submitted-method change : -8.33e-01 -8.34e-01 -2.09e-02 +3.21e-05 +2.94e-06 -8.33e-01 
+     drift of unperturbed IC (km):     43265     43137      1511         2         0     43220 
+ # 4 lmax0 = 1903.5097   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.44e-03 -1.45e-03 +7.09e-06 -1.21e-06 -1.85e-09 -1.44e-03 
+     submitted-method change : -9.92e-01 -9.94e-01 -1.50e-02 -2.21e-05 +2.00e-06 -9.93e-01 
+     drift of unperturbed IC (km):     66823     67121      1413         2         0     66925 
+
+===== L3 vertical =====
+ # 1 lmax0 = 3.0395   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.99e-01 +9.09e-01 +1.10e-03 -1.50e-10 +1.22e-10 +9.01e-01 
+     submitted-method change : +6.23e-01 +6.57e-01 -4.11e-03 +1.04e-09 -2.56e-07 +6.31e-01 
+     drift of unperturbed IC (km):     76907     77656       120         0         0     77075 
+ # 2 lmax0 = 3.0385   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.98e-01 +9.08e-01 +1.10e-03 -1.22e-10 +1.52e-10 +9.00e-01 
+     submitted-method change : +6.19e-01 +6.53e-01 -4.11e-03 +1.04e-09 -2.57e-07 +6.27e-01 
+     drift of unperturbed IC (km):     76812     77558       120         0         0     76979 
+ # 3 lmax0 = 3.0343   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.95e-01 +9.05e-01 +1.10e-03 -1.23e-10 +1.50e-10 +8.96e-01 
+     submitted-method change : +6.03e-01 +6.37e-01 -4.12e-03 +1.04e-09 -2.57e-07 +6.11e-01 
+     drift of unperturbed IC (km):     76421     77159       120         0         0     76588 
+ # 4 lmax0 = 3.0236   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.86e-01 +8.96e-01 +1.10e-03 -1.22e-10 +1.45e-10 +8.88e-01 
+     submitted-method change : +5.63e-01 +5.95e-01 -4.13e-03 +1.04e-09 -2.57e-07 +5.71e-01 
+     drift of unperturbed IC (km):     75420     76137       120         0         0     75587 
+
+===== Submitted orbits =====
+ # 1 lmax0 = 3346.0825   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.58e-03 -7.54e-03 +1.97e-05 -6.81e-07 -3.40e-09 -7.56e-03 
+     submitted-method change : -8.84e-01 -8.85e-01 -2.78e-02 +1.92e-04 +4.11e-06 -8.84e-01 
+     drift of unperturbed IC (km):     37289     36982      1621        11         0     37176 
+ # 2 lmax0 = 1176.0663   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +4.93e-02 +4.88e-02 -7.77e-05 +2.01e-06 +5.07e-09 +4.92e-02 
+     submitted-method change : -9.76e-01 -9.75e-01 +1.79e-02 +4.79e-05 -1.29e-06 -9.76e-01 
+     drift of unperturbed IC (km):    283875    282570      1205         3         0    283638 
+ # 3 lmax0 = 3.0391   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.99e-01 +9.09e-01 +1.10e-03 -1.23e-10 +1.50e-10 +9.00e-01 
+     submitted-method change : +6.22e-01 +6.55e-01 -4.11e-03 +1.04e-09 -2.56e-07 +6.29e-01 
+     drift of unperturbed IC (km):     76870     77618       120         0         0     77038 
+
+Total time 13.5 min
+Saved data/perturbed.mat
+######## main_02_perturbed_orbits done in 13.8 min ########
+
+
+######## main_03_bicircular ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+Synodic period 6.791194 TU = 29.491 d
+L1 halo 5:2  cr A th0=   0      | rho/rev CR3BP    79.6322  BCR4BP    76.0760  rate   -1.04%  rp  35965 ->  35243 km | closure 4e-12 trace(rel) 4e-16
+L1 halo 5:2  cr A th0=   0 srp  | rho/rev CR3BP    79.6322  BCR4BP    76.0754  rate   -1.04%  rp  35965 ->  35247 km | closure 6e-13 trace(rel) 2e-16
+L1 halo 5:2  cr A th0= 180      | rho/rev CR3BP    79.6322  BCR4BP    76.0855  rate   -1.04%  rp  35965 ->  35235 km | closure 4e-12 trace(rel) 0e+00
+L1 halo 5:2  cr A th0= 180 srp  | rho/rev CR3BP    79.6322  BCR4BP    76.0861  rate   -1.04%  rp  35965 ->  35228 km | closure 5e-13 trace(rel) 2e-16
+L1 halo 5:2  cr B th0=   0      | rho/rev CR3BP    79.6322  BCR4BP    76.0759  rate   -1.04%  rp  35964 ->  34225 km | closure 1e-11 trace(rel) 6e-16
+L1 halo 5:2  cr B th0=   0 srp  | rho/rev CR3BP    79.6322  BCR4BP    76.0754  rate   -1.04%  rp  35964 ->  35247 km | closure 3e-13 trace(rel) 6e-16
+L1 halo 5:2  cr B th0= 180      | rho/rev CR3BP    79.6322  BCR4BP    76.0855  rate   -1.04%  rp  35964 ->  34246 km | closure 1e-11 trace(rel) 0e+00
+L1 halo 5:2  cr B th0= 180 srp  | rho/rev CR3BP    79.6322  BCR4BP    76.0861  rate   -1.04%  rp  35964 ->  35228 km | closure 2e-13 trace(rel) 4e-16
+L1 halo 3:1  cr A th0=   0      | does not persist: branch turns back at eps = 0.142 (branch turned back (fold in Sun mass))
+L1 halo 3:1  cr A th0= 180      | does not persist: branch turns back at eps = 0.142 (branch turned back (fold in Sun mass))
+L1 halo 3:1  cr B th0=   0      | does not persist: branch turns back at eps = 0.144 (branch turned back (fold in Sun mass))
+L1 halo 3:1  cr B th0= 180      | does not persist: branch turns back at eps = 0.144 (branch turned back (fold in Sun mass))
+L2 halo 2:1  cr A th0=   0      | rho/rev CR3BP  1010.3944  BCR4BP   905.0297  rate   -1.59%  rp  49350 ->  50539 km | closure 7e-12 trace(rel) 0e+00
+L2 halo 2:1  cr A th0=   0 srp  | rho/rev CR3BP  1010.3944  BCR4BP   905.0307  rate   -1.59%  rp  49350 ->  50540 km | closure 6e-14 trace(rel) 6e-16
+L2 halo 2:1  cr A th0= 180      | rho/rev CR3BP  1010.3944  BCR4BP   905.0297  rate   -1.59%  rp  49350 ->  50539 km | closure 7e-12 trace(rel) 7e-16
+L2 halo 2:1  cr A th0= 180 srp  | rho/rev CR3BP  1010.3944  BCR4BP   905.0307  rate   -1.59%  rp  49350 ->  50539 km | closure 4e-14 trace(rel) 1e-16
+L2 halo 2:1  cr B th0=   0      | rho/rev CR3BP  1010.3944  BCR4BP   881.2532  rate   -1.98%  rp  49350 ->  43528 km | closure 6e-11 trace(rel) 4e-16
+L2 halo 2:1  cr B th0=   0 srp  | rho/rev CR3BP  1010.3944  BCR4BP   881.2557  rate   -1.98%  rp  49350 ->  43527 km | closure 8e-14 trace(rel) 3e-16
+L2 halo 2:1  cr B th0= 180      | rho/rev CR3BP  1010.3944  BCR4BP   881.2532  rate   -1.98%  rp  49350 ->  43529 km | closure 6e-11 trace(rel) 4e-16
+L2 halo 2:1  cr B th0= 180 srp  | rho/rev CR3BP  1010.3944  BCR4BP   881.2557  rate   -1.98%  rp  49350 ->  43527 km | closure 6e-14 trace(rel) 4e-16
+L2 halo 5:2  cr A th0=   0      | rho/rev CR3BP    18.0778  BCR4BP    19.5052  rate   +2.63%  rp  24432 ->  21778 km | closure 9e-12 trace(rel) 5e-16
+L2 halo 5:2  cr A th0=   0 srp  | rho/rev CR3BP    18.0778  BCR4BP    19.5057  rate   +2.63%  rp  24432 ->  21776 km | closure 1e-12 trace(rel) 2e-16
+L2 halo 5:2  cr A th0= 180      | rho/rev CR3BP    18.0778  BCR4BP    19.4974  rate   +2.61%  rp  24432 ->  21757 km | closure 8e-12 trace(rel) 3e-16
+L2 halo 5:2  cr A th0= 180 srp  | rho/rev CR3BP    18.0778  BCR4BP    19.4969  rate   +2.61%  rp  24432 ->  21761 km | closure 1e-12 trace(rel) 2e-16
+L2 halo 5:2  cr B th0=   0      | rho/rev CR3BP    18.0778  BCR4BP    19.5052  rate   +2.63%  rp  24432 ->  21781 km | closure 2e-13 trace(rel) 3e-15
+L2 halo 5:2  cr B th0=   0 srp  | rho/rev CR3BP    18.0778  BCR4BP    19.5057  rate   +2.63%  rp  24432 ->  21776 km | closure 2e-12 trace(rel) 2e-16
+L2 halo 5:2  cr B th0= 180      | rho/rev CR3BP    18.0778  BCR4BP    19.4974  rate   +2.61%  rp  24432 ->  21758 km | closure 4e-13 trace(rel) 1e-15
+L2 halo 5:2  cr B th0= 180 srp  | rho/rev CR3BP    18.0778  BCR4BP    19.4969  rate   +2.61%  rp  24432 ->  21763 km | closure 2e-12 trace(rel) 3e-16
+L2 NRHO 9:2  cr A th0=   0      | rho/rev CR3BP     2.1783  BCR4BP     2.1952  rate   +0.99%  rp   3225 ->   3199 km | closure 4e-11 trace(rel) 2e-16
+L2 NRHO 9:2  cr A th0=   0 srp  | rho/rev CR3BP     2.1783  BCR4BP     2.1952  rate   +0.99%  rp   3225 ->   3201 km | closure 1e-11 trace(rel) 4e-16
+L2 NRHO 9:2  cr A th0= 180      | rho/rev CR3BP     2.1783  BCR4BP     2.1952  rate   +0.99%  rp   3225 ->   3199 km | closure 3e-11 trace(rel) 4e-16
+L2 NRHO 9:2  cr A th0= 180 srp  | rho/rev CR3BP     2.1783  BCR4BP     2.1952  rate   +0.99%  rp   3225 ->   3197 km | closure 4e-11 trace(rel) 2e-16
+L2 NRHO 9:2  cr B th0=   0      | rho/rev CR3BP     2.1783  BCR4BP     2.1952  rate   +0.99%  rp   3225 ->   3199 km | closure 4e-11 trace(rel) 3e-15
+L2 NRHO 9:2  cr B th0=   0 srp  | rho/rev CR3BP     2.1783  BCR4BP     2.1952  rate   +0.99%  rp   3225 ->   3201 km | closure 1e-11 trace(rel) 3e-15
+L2 NRHO 9:2  cr B th0= 180      | rho/rev CR3BP     2.1783  BCR4BP     1.3311  rate  -63.27%  rp   3225 -> 1116870 km | closure 6e-11 trace(rel) 1e-15
+L2 NRHO 9:2  cr B th0= 180 srp  | rho/rev CR3BP     2.1783  BCR4BP     1.3310  rate  -63.27%  rp   3225 -> 1117039 km | closure 9e-13 trace(rel) 1e-15
+Part A time 59.8 min
+L1 halo (Az~10,000 km)       FTLE(1 month) CR3BP 2.9123 | BCR4BP+SRP min 2.9011 max 2.9172 (-0.4% .. +0.2%) | max dev 9594 km | converged 12/12
+L1 halo (Az~40,000 km)       FTLE(1 month) CR3BP 2.3233 | BCR4BP+SRP min 2.3134 max 2.3298 (-0.4% .. +0.3%) | max dev 15154 km | converged 12/12
+L2 halo (Az~10,000 km)       FTLE(1 month) CR3BP 2.1367 | BCR4BP+SRP min 2.1390 max 2.1516 (+0.1% .. +0.7%) | max dev 16024 km | converged 12/12
+L2 halo (Az~40,000 km)       FTLE(1 month) CR3BP 1.9629 | BCR4BP+SRP min 1.9594 max 1.9835 (-0.2% .. +1.0%) | max dev 16576 km | converged 12/12
+L3 vertical (submitted)      FTLE(1 month) CR3BP 0.5816 | BCR4BP+SRP min 0.5765 max 0.5901 (-0.9% .. +1.5%) | max dev 6404 km | converged 12/12
+L3 halo (near bifurcation)   FTLE(1 month) CR3BP 0.9145 | BCR4BP+SRP min 0.8848 max 0.9547 (-3.2% .. +4.4%) | max dev 174399 km | converged 12/12
+Part B time 6.4 min
+Saved data/bicircular.mat
+######## main_03_bicircular done in 66.3 min ########
+
+
+######## main_04_station_keeping ########
+Starting 6 background MATLAB copies for stage 4 (logs in results/sk_logs).
+  stage 4: 0/6 parts finished  [1 min]
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_all_analysis>run_stage4_parallel', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m', 72)" style="font-weight:bold">run_all_analysis>run_stage4_parallel</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m',72,0)">line 72</a>)
+A stage-4 copy stopped with an error; see results/sk_logs. Rerun with run_all_analysis(4).
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_all_analysis', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m', 23)" style="font-weight:bold">run_all_analysis</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m',23,0)">line 23</a>)
+        run_stage4_parallel(root);                         % several MATLAB copies
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+clear
+clc
+run_all_analysis(4)
+
+
+######## main_04_station_keeping ########
+Starting 6 background MATLAB copies for stage 4 (logs in results/sk_logs).
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_all_analysis>run_stage4_parallel', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m', 62)" style="font-weight:bold">run_all_analysis>run_stage4_parallel</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m',62,0)">line 62</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_all_analysis', 'C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m', 23)" style="font-weight:bold">run_all_analysis</a> (<a href="matlab: opentoline('C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT\run_all_analysis.m',23,0)">line 23</a>)
+        run_stage4_parallel(root);                         % several MATLAB copies
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+clc
+run_all_analysis(4)
+
+
+######## main_04_station_keeping ########
+Starting 6 background MATLAB copies for stage 4 (logs in results/sk_logs).
+  stage 4: 0/6 parts finished  [1 min]
+  stage 4: 0/6 parts finished  [2 min]
+  stage 4: 0/6 parts finished  [3 min]
+  stage 4: 0/6 parts finished  [4 min]
+  stage 4: 0/6 parts finished  [5 min]
+  stage 4: 0/6 parts finished  [6 min]
+  stage 4: 0/6 parts finished  [7 min]
+  stage 4: 0/6 parts finished  [8 min]
+  stage 4: 0/6 parts finished  [9 min]
+  stage 4: 0/6 parts finished  [10 min]
+  stage 4: 0/6 parts finished  [11 min]
+  stage 4: 0/6 parts finished  [12 min]
+  stage 4: 0/6 parts finished  [13 min]
+  stage 4: 0/6 parts finished  [14 min]
+  stage 4: 0/6 parts finished  [15 min]
+  stage 4: 0/6 parts finished  [16 min]
+  stage 4: 0/6 parts finished  [17 min]
+  stage 4: 0/6 parts finished  [18 min]
+  stage 4: 0/6 parts finished  [19 min]
+  stage 4: 0/6 parts finished  [20 min]
+  stage 4: 0/6 parts finished  [21 min]
+  stage 4: 0/6 parts finished  [22 min]
+  stage 4: 0/6 parts finished  [23 min]
+  stage 4: 0/6 parts finished  [24 min]
+  stage 4: 0/6 parts finished  [25 min]
+  stage 4: 0/6 parts finished  [26 min]
+  stage 4: 0/6 parts finished  [27 min]
+  stage 4: 0/6 parts finished  [28 min]
+  stage 4: 0/6 parts finished  [29 min]
+  stage 4: 0/6 parts finished  [30 min]
+  stage 4: 0/6 parts finished  [31 min]
+  stage 4: 0/6 parts finished  [32 min]
+  stage 4: 1/6 parts finished  [33 min]
+  stage 4: 4/6 parts finished  [34 min]
+  stage 4: 4/6 parts finished  [35 min]
+  stage 4: 5/6 parts finished  [36 min]
+  stage 4: 5/6 parts finished  [37 min]
+  stage 4: 5/6 parts finished  [38 min]
+  stage 4: 5/6 parts finished  [39 min]
+  stage 4: 5/6 parts finished  [40 min]
+  stage 4: 5/6 parts finished  [41 min]
+  stage 4: 5/6 parts finished  [42 min]
+  stage 4: 5/6 parts finished  [43 min]
+  stage 4: 5/6 parts finished  [44 min]
+  stage 4: 5/6 parts finished  [45 min]
+  stage 4: 5/6 parts finished  [46 min]
+  stage 4: 5/6 parts finished  [47 min]
+  stage 4: 5/6 parts finished  [48 min]
+  stage 4: 5/6 parts finished  [49 min]
+  stage 4: 5/6 parts finished  [50 min]
+  stage 4: 5/6 parts finished  [51 min]
+  stage 4: 5/6 parts finished  [52 min]
+  stage 4: 5/6 parts finished  [53 min]
+  stage 4: 5/6 parts finished  [54 min]
+  stage 4: 6/6 parts finished  [55 min]
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+L1 halo Az~10,000 km (CR3BP)                     dv =   42.495 m/s/yr (95%:   58.968)  lost 3/50
+L2 halo Az~10,000 km (CR3BP)                     dv =   20.837 m/s/yr (95%:   27.680)  lost 0/50
+L3 halo (CR3BP)                                  dv =    0.591 m/s/yr (95%:    0.869)  lost 0/50
+L1 halo 5:2 (CR3BP)                              dv =    8.395 m/s/yr (95%:   10.331)  lost 0/50
+L1 halo 5:2 (BCR4BP+SRP, theta0=0 deg)           dv =    9.681 m/s/yr (95%:   13.864)  lost 0/50
+L2 halo 2:1 (CR3BP)                              dv =   22.319 m/s/yr (95%:   30.831)  lost 1/50
+L2 halo 2:1 (BCR4BP+SRP, theta0=0 deg)           dv =   34.889 m/s/yr (95%:   58.926)  lost 4/50
+L2 halo 5:2 (CR3BP)                              dv =   27.287 m/s/yr (95%:   47.387)  lost 35/50
+L2 halo 5:2 (BCR4BP+SRP, theta0=0 deg)           dv =   44.338 m/s/yr (95%:   77.406)  lost 9/50
+L2 NRHO 9:2 (CR3BP)                              dv =   31.539 m/s/yr (95%:   49.162)  lost 45/50
+L2 NRHO 9:2 (BCR4BP+SRP, theta0=0 deg)           dv =   41.366 m/s/yr (95%:   51.208)  lost 47/50
+Saved data/station_keeping.mat
+######## main_04_station_keeping done in 55.2 min ########
+
+
+######## main_05_numerical_checks ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+JPL L1 halo N   : 15 orbits, max closure 6.9e-11, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L2 halo N   : 15 orbits, max closure 2.4e-10, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L2 halo S   : 15 orbits, max closure 2.4e-10, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L3 halo N   : 15 orbits, max closure 4.3e-09, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L1 vertical : 15 orbits, max closure 1.3e-09, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L3 vertical : 15 orbits, max closure 5.6e-12, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+L1 vertical (submitted)  rho_max at tol 1e-10..1e-13: 3346.08246083 3346.08245990 3346.08245994 3346.08245992   (spread 2.8e-10 rel.)
+L2 halo                  rho_max at tol 1e-10..1e-13: 1073.17463764 1073.17463759 1073.17463765 1073.17463765   (spread 6.0e-11 rel.)
+L3 vertical (submitted)  rho_max at tol 1e-10..1e-13: 3.03909215 3.03909215 3.03909215 3.03909215   (spread 2.0e-11 rel.)
+345 monodromy matrices: max |tr M - sum(lam)|/|tr M| = 8.5e-13, max |det M - 1| = 2.4e-09, max closure = 1.9e-09
+Saved data/checks.mat
+######## main_05_numerical_checks done in 0.1 min ########
+
+
+######## make_tables ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+Tables and numbers.tex written to results\tables
+######## make_tables done in 0.0 min ########
+
+
+######## main_04_station_keeping ########
+Starting 6 background MATLAB copies for stage 4 (logs in results/sk_logs).
+  stage 4: 0/6 parts finished  [1 min]
+  stage 4: 0/6 parts finished  [2 min]
+  stage 4: 0/6 parts finished  [3 min]
+  stage 4: 0/6 parts finished  [4 min]
+  stage 4: 0/6 parts finished  [5 min]
+  stage 4: 0/6 parts finished  [6 min]
+  stage 4: 0/6 parts finished  [7 min]
+  stage 4: 0/6 parts finished  [8 min]
+  stage 4: 0/6 parts finished  [9 min]
+  stage 4: 0/6 parts finished  [10 min]
+  stage 4: 0/6 parts finished  [11 min]
+  stage 4: 0/6 parts finished  [12 min]
+  stage 4: 0/6 parts finished  [13 min]
+  stage 4: 0/6 parts finished  [14 min]
+  stage 4: 0/6 parts finished  [15 min]
+  stage 4: 0/6 parts finished  [16 min]
+  stage 4: 0/6 parts finished  [17 min]
+  stage 4: 0/6 parts finished  [18 min]
+  stage 4: 0/6 parts finished  [19 min]
+  stage 4: 0/6 parts finished  [20 min]
+  stage 4: 0/6 parts finished  [21 min]
+  stage 4: 0/6 parts finished  [22 min]
+  stage 4: 0/6 parts finished  [23 min]
+  stage 4: 0/6 parts finished  [24 min]
+  stage 4: 0/6 parts finished  [25 min]
+  stage 4: 0/6 parts finished  [26 min]
+  stage 4: 1/6 parts finished  [27 min]
+  stage 4: 3/6 parts finished  [28 min]
+  stage 4: 3/6 parts finished  [29 min]
+  stage 4: 4/6 parts finished  [30 min]
+  stage 4: 5/6 parts finished  [31 min]
+  stage 4: 5/6 parts finished  [32 min]
+  stage 4: 5/6 parts finished  [33 min]
+  stage 4: 5/6 parts finished  [34 min]
+  stage 4: 5/6 parts finished  [35 min]
+  stage 4: 5/6 parts finished  [36 min]
+  stage 4: 6/6 parts finished  [37 min]
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+L1 halo Az~10,000 km (CR3BP)                     dv =   42.495 m/s/yr (95%:   58.968)  lost 3/50
+L2 halo Az~10,000 km (CR3BP)                     dv =   20.837 m/s/yr (95%:   27.680)  lost 0/50
+L3 halo (CR3BP)                                  dv =    2.321 m/s/yr (95%:    4.969)  lost 0/50
+L1 halo 5:2 (CR3BP)                              dv =    8.395 m/s/yr (95%:   10.331)  lost 0/50
+L1 halo 5:2 (BCR4BP+SRP, theta0=0 deg)           dv =    9.681 m/s/yr (95%:   13.864)  lost 0/50
+L2 halo 2:1 (CR3BP)                              dv =   22.319 m/s/yr (95%:   30.831)  lost 1/50
+L2 halo 2:1 (BCR4BP+SRP, theta0=0 deg)           dv =   34.889 m/s/yr (95%:   58.926)  lost 4/50
+L2 halo 5:2 (CR3BP)                              dv =   16.333 m/s/yr (95%:   29.866)  lost 0/50
+L2 halo 5:2 (BCR4BP+SRP, theta0=0 deg)           dv =   91.418 m/s/yr (95%:  176.113)  lost 13/50
+L2 NRHO 9:2 (CR3BP)                              dv =    1.558 m/s/yr (95%:    1.928)  lost 0/50
+L2 NRHO 9:2 (BCR4BP+SRP, theta0=0 deg)           dv =    4.745 m/s/yr (95%:    8.730)  lost 0/50
+Saved data/station_keeping.mat
+######## main_04_station_keeping done in 37.1 min ########
+
+
+######## main_05_numerical_checks ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+JPL fields: x, y, z, vx, vy, vz, jacobi, period, stability
+JPL first row parsed: [-0.41456185 2.7726895e-23 0.9075312 -1.1555581e-12 1.4076145 3.9979936e-13 NaN 3.1233144 NaN]
+JPL L1 halo N   : 15 orbits, max closure 6.9e-11, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L2 halo N   : 15 orbits, max closure 2.4e-10, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L2 halo S   : 15 orbits, max closure 2.4e-10, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L3 halo N   : 15 orbits, max closure 4.3e-09, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L1 vertical : 15 orbits, max closure 1.3e-09, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+JPL L3 vertical : 15 orbits, max closure 5.6e-12, max rel. diff in stability index NaN (mu_JPL = 0.012150585609624)
+L1 vertical (submitted)  rho_max at tol 1e-10..1e-13: 3346.08246083 3346.08245990 3346.08245994 3346.08245992   (spread 2.8e-10 rel.)
+L2 halo                  rho_max at tol 1e-10..1e-13: 1073.17463764 1073.17463759 1073.17463765 1073.17463765   (spread 6.0e-11 rel.)
+L3 vertical (submitted)  rho_max at tol 1e-10..1e-13: 3.03909215 3.03909215 3.03909215 3.03909215   (spread 2.0e-11 rel.)
+345 monodromy matrices: max |tr M - sum(lam)|/|tr M| = 8.5e-13, max |det M - 1| = 2.4e-09, max closure = 1.9e-09
+Saved data/checks.mat
+######## main_05_numerical_checks done in 0.1 min ########
+
+
+######## make_tables ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+Tables and numbers.tex written to results\tables
+######## make_tables done in 0.0 min ########
+
+
+######## main_02_perturbed_orbits ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+
+===== L1 halo =====
+ # 1 lmax0 = 2312.6675   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.01e-02 -1.01e-02 +2.64e-05 +1.93e-06 -4.54e-09 -1.01e-02 
+     submitted-method change : -9.49e-01 -9.50e-01 -1.45e-02 +7.25e-05 +2.17e-06 -9.50e-01 
+     drift of unperturbed IC (km):     37612     37530      1226         6         0     37584 
+ # 2 lmax0 = 1615.7207   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.36e-03 -7.32e-03 +2.01e-05 +1.51e-06 -3.55e-09 -7.34e-03 
+     submitted-method change : -9.17e-01 -9.17e-01 -8.71e-03 +2.78e-05 +1.27e-06 -9.17e-01 
+     drift of unperturbed IC (km):     81962     81616       960         3         0     81841 
+ # 3 lmax0 = 770.9265   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -9.27e-04 -9.32e-04 +5.13e-06 +7.90e-07 -1.23e-09 -9.21e-04 
+     submitted-method change : -7.40e-01 -7.37e-01 -2.28e-03 +2.26e-06 +3.18e-07 -7.39e-01 
+     drift of unperturbed IC (km):    113648    113307       571         1         0    113527 
+ # 4 lmax0 = 97.6642   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.20e-02 +2.19e-02 -5.60e-05 -1.32e-06 +9.05e-09 +2.20e-02 
+     submitted-method change : -4.56e-01 -4.53e-01 +9.87e-04 +5.66e-07 -1.32e-07 -4.55e-01 
+     drift of unperturbed IC (km):     41974     41762       118         0         0     41900 
+ # 5 lmax0 = 35.0619   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +3.77e-02 +3.76e-02 -1.12e-04 -3.90e-06 +1.98e-08 +3.76e-02 
+     submitted-method change : -2.76e-01 -2.74e-01 +7.34e-04 +1.41e-07 -9.58e-08 -2.75e-01 
+     drift of unperturbed IC (km):     18759     18655        49         0         0     18723 
+ # 6 lmax0 = 11.0142   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -2.79e-01 -2.78e-01 +6.72e-04 -3.84e-06 -7.73e-08 -2.79e-01 
+     submitted-method change : -1.08e-01 -1.08e-01 +3.44e-04 -3.67e-06 -4.47e-08 -1.08e-01 
+     drift of unperturbed IC (km):      7779      7735        20         0         0      7763 
+ # 7 lmax0 = 4.5886   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -3.62e-01 -3.60e-01 +8.40e-04 -1.20e-05 -9.26e-08 -3.61e-01 
+     submitted-method change : +2.18e-01 +2.18e-01 -9.32e-04 -2.28e-05 +1.12e-07 +2.18e-01 
+     drift of unperturbed IC (km):      5748      5713        14         0         0      5735 
+ # 8 lmax0 = 1.0000   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.31e-05 +2.11e-06 -2.22e-07 +1.28e-05 +5.09e-07 -1.93e-06 
+     submitted-method change : +2.07e+00 +2.06e+00 -1.31e-05 -1.31e-05 +9.87e-04 +2.07e+00 
+     drift of unperturbed IC (km):      5425      5389        12         0         0      5413 
+ # 9 lmax0 = 2.4975   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +1.87e-01 +1.86e-01 -3.94e-04 +1.89e-05 +3.81e-08 +1.87e-01 
+     submitted-method change : +4.75e-01 +4.72e-01 -1.24e-03 -7.03e-06 +1.43e-07 +4.74e-01 
+     drift of unperturbed IC (km):      5569      5531        12         0         0      5556 
+ #10 lmax0 = 4.0730   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +7.11e-02 +7.05e-02 -1.33e-04 +2.62e-05 +1.20e-08 +7.10e-02 
+     submitted-method change : +1.59e-01 +1.58e-01 -3.53e-04 +1.71e-05 +3.70e-08 +1.59e-01 
+     drift of unperturbed IC (km):      5780      5740        12         1         0      5767 
+ #11 lmax0 = 4.7721   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +5.02e-03 +4.93e-03 -1.69e-04 +8.89e-05 +1.67e-08 +5.16e-03 
+     submitted-method change : +1.09e-01 +1.08e-01 -2.24e-04 +1.21e-04 +2.10e-08 +1.09e-01 
+     drift of unperturbed IC (km):      6492      6446        13         3         0      6478 
+ #12 lmax0 = 5.4872   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +9.27e-03 +9.13e-03 -1.77e-06 +1.31e-03 -3.92e-09 +1.01e-02 
+     submitted-method change : +1.33e-01 +1.32e-01 -2.81e-04 +1.16e-03 +2.58e-08 +1.34e-01 
+     drift of unperturbed IC (km):      9533      9465        20        17         0      9517 
+
+===== L2 halo =====
+ # 1 lmax0 = 1199.1282   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +4.99e-02 +4.94e-02 -7.85e-05 +2.04e-06 +5.13e-09 +4.98e-02 
+     submitted-method change : -9.77e-01 -9.76e-01 +1.84e-02 +5.04e-05 -1.32e-06 -9.76e-01 
+     drift of unperturbed IC (km):    285271    283963      1223         3         0    285033 
+ # 2 lmax0 = 739.3188   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +3.44e-02 +3.41e-02 -5.61e-05 +1.43e-06 +3.64e-09 +3.44e-02 
+     submitted-method change : -9.45e-01 -9.44e-01 +9.72e-03 +1.33e-05 -7.14e-07 -9.45e-01 
+     drift of unperturbed IC (km):    249246    248006       842         1         0    249016 
+ # 3 lmax0 = 283.7779   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.18e-03 -5.11e-03 +5.14e-06 +3.70e-07 -6.44e-10 -5.17e-03 
+     submitted-method change : -7.71e-01 -7.67e-01 +2.23e-03 -1.07e-06 -1.72e-07 -7.70e-01 
+     drift of unperturbed IC (km):    174227    173133       392         0         0    174013 
+ # 4 lmax0 = 77.6469   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.01e-01 -9.98e-02 +1.63e-04 -1.79e-06 -1.20e-08 -1.01e-01 
+     submitted-method change : -1.91e-01 -1.87e-01 -2.25e-04 -1.42e-06 +1.62e-08 -1.90e-01 
+     drift of unperturbed IC (km):     81973     81274       133         0         0     81829 
+ # 5 lmax0 = 32.9087   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.31e-01 +2.29e-01 -3.91e-04 -2.30e-06 +3.37e-08 +2.31e-01 
+     submitted-method change : +1.40e-01 +1.40e-01 -4.22e-04 -2.01e-06 +3.26e-08 +1.40e-01 
+     drift of unperturbed IC (km):     42521     42122        64         0         0     42436 
+ # 6 lmax0 = 10.2534   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.65e-01 +2.63e-01 -4.61e-04 -8.42e-06 +4.23e-08 +2.65e-01 
+     submitted-method change : +9.25e-02 +9.13e-02 -1.06e-04 -8.61e-06 +6.97e-09 +9.23e-02 
+     drift of unperturbed IC (km):     18191     18017        28         0         0     18154 
+ # 7 lmax0 = 2.8414   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +4.61e-01 +4.57e-01 -8.49e-04 -3.63e-05 +8.25e-08 +4.60e-01 
+     submitted-method change : +7.11e-01 +7.05e-01 +6.08e-03 -1.21e-04 -5.23e-07 +7.10e-01 
+     drift of unperturbed IC (km):     10676     10578        17         0         0     10655 
+ # 8 lmax0 = 1.0000   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -2.59e-06 -3.79e-06 -1.89e-07 +2.50e-05 -4.73e-07 +4.60e-07 
+     submitted-method change : +1.36e+00 +1.35e+00 +5.54e-02 -1.00e-05 -1.00e-05 +1.36e+00 
+     drift of unperturbed IC (km):      6708      6650        12         0         0      6695 
+ # 9 lmax0 = 2.5943   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.91e-02 -5.87e-02 +1.20e-04 +3.01e-05 -1.44e-08 -5.89e-02 
+     submitted-method change : -3.47e-01 -3.43e-01 +4.32e-04 +4.99e-06 -3.97e-08 -3.46e-01 
+     drift of unperturbed IC (km):      5397      5353        10         1         0      5387 
+ #10 lmax0 = 3.0438   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -2.63e-02 -2.61e-02 +5.90e-05 +1.93e-05 -6.62e-09 -2.62e-02 
+     submitted-method change : -3.91e-02 -3.88e-02 +6.34e-05 +2.99e-05 -8.09e-09 -3.90e-02 
+     drift of unperturbed IC (km):      4103      4070         8         1         0      4095 
+ #11 lmax0 = 2.6546   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.61e-02 -5.57e-02 +1.18e-04 -2.98e-05 -1.14e-08 -5.61e-02 
+     submitted-method change : +7.14e-03 +7.06e-03 -4.55e-06 +9.52e-05 -2.63e-09 +7.23e-03 
+     drift of unperturbed IC (km):      3190      3165         6         3         0      3185 
+ #12 lmax0 = 1.3374   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -2.52e-01 -2.52e-01 +9.34e-04 -3.36e-03 -8.82e-08 -2.52e-01 
+     submitted-method change : +7.28e-02 +7.21e-02 -1.00e-04 +1.87e-03 -6.61e-10 +7.40e-02 
+     drift of unperturbed IC (km):      2047      2031         4        13         0      2047 
+
+===== L3 halo =====
+ # 1 lmax0 = 2.3346   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +6.41e-01 +6.48e-01 +8.87e-04 -3.24e-09 -2.34e-08 +6.41e-01 
+     submitted-method change : +2.08e+02 +2.08e+02 +6.77e-01 -1.48e-07 -2.61e-04 +2.09e+02 
+     drift of unperturbed IC (km):     84150     83929       193         0         0     84331 
+ # 2 lmax0 = 2.2589   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +1.84e-01 +1.81e-01 +1.01e-03 -1.36e-09 -2.27e-08 +1.84e-01 
+     submitted-method change : +2.84e+02 +2.84e+02 +9.52e-01 -6.19e-08 -4.18e-04 +2.85e+02 
+     drift of unperturbed IC (km):     99181     99225       201         0         0     99358 
+ # 3 lmax0 = 2.0830   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.31e-02 +7.98e-02 +9.49e-04 +1.01e-08 -3.61e-08 +8.39e-02 
+     submitted-method change : +5.20e+02 +5.19e+02 +2.50e+00 +1.41e-06 -1.66e-03 +5.20e+02 
+     drift of unperturbed IC (km):    137760    138273       219         0         0    137915 
+ # 4 lmax0 = 1.9762   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +2.76e-02 +2.37e-02 +9.00e-04 -1.93e-08 -6.34e-08 +2.84e-02 
+     submitted-method change : +7.31e+02 +7.28e+02 +5.55e+00 +7.45e-06 -5.28e-03 +7.31e+02 
+     drift of unperturbed IC (km):    163083    163746       231         0         0    163216 
+ # 5 lmax0 = 1.8871   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.20e-02 -1.62e-02 +8.44e-04 -1.03e-07 +5.04e-08 -1.12e-02 
+     submitted-method change : +1.05e+03 +1.05e+03 +1.36e+01 +3.30e-05 -1.94e-02 +1.05e+03 
+     drift of unperturbed IC (km):    184357    185059       241         0         0    184469 
+ # 6 lmax0 = 1.8241   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.55e-02 -6.97e-02 +7.95e-04 +1.11e-07 -1.91e-07 -6.48e-02 
+     submitted-method change : +1.50e+03 +1.50e+03 +3.09e+01 +1.10e-04 -6.53e-02 +1.50e+03 
+     drift of unperturbed IC (km):    198673    199356       248         0         0    198769 
+
+===== L1 vertical =====
+ # 1 lmax0 = 3353.5220   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.60e-03 -7.56e-03 +1.98e-05 -6.77e-07 -3.37e-09 -7.58e-03 
+     submitted-method change : -8.84e-01 -8.85e-01 -2.78e-02 +1.94e-04 +4.12e-06 -8.85e-01 
+     drift of unperturbed IC (km):     37242     36933      1622        11         0     37128 
+ # 2 lmax0 = 3100.4272   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -6.99e-03 -6.95e-03 +1.84e-05 -7.87e-07 -3.23e-09 -6.97e-03 
+     submitted-method change : -8.73e-01 -8.74e-01 -2.57e-02 +1.31e-04 +3.76e-06 -8.73e-01 
+     drift of unperturbed IC (km):     38882     38604      1589         8         0     38781 
+ # 3 lmax0 = 2540.7411   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -5.11e-03 -5.08e-03 +1.45e-05 -1.01e-06 -2.70e-09 -5.10e-03 
+     submitted-method change : -8.33e-01 -8.34e-01 -2.09e-02 +3.21e-05 +2.94e-06 -8.33e-01 
+     drift of unperturbed IC (km):     43265     43137      1511         2         0     43220 
+ # 4 lmax0 = 1903.5097   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -1.44e-03 -1.45e-03 +7.09e-06 -1.21e-06 -1.85e-09 -1.44e-03 
+     submitted-method change : -9.92e-01 -9.94e-01 -1.50e-02 -2.21e-05 +2.00e-06 -9.93e-01 
+     drift of unperturbed IC (km):     66823     67121      1413         2         0     66925 
+
+===== L3 vertical =====
+ # 1 lmax0 = 3.0395   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.99e-01 +9.09e-01 +1.10e-03 -1.50e-10 +1.22e-10 +9.01e-01 
+     submitted-method change : +6.23e-01 +6.57e-01 -4.11e-03 +1.04e-09 -2.56e-07 +6.31e-01 
+     drift of unperturbed IC (km):     76907     77656       120         0         0     77075 
+ # 2 lmax0 = 3.0385   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.98e-01 +9.08e-01 +1.10e-03 -1.22e-10 +1.52e-10 +9.00e-01 
+     submitted-method change : +6.19e-01 +6.53e-01 -4.11e-03 +1.04e-09 -2.57e-07 +6.27e-01 
+     drift of unperturbed IC (km):     76812     77558       120         0         0     76979 
+ # 3 lmax0 = 3.0343   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.95e-01 +9.05e-01 +1.10e-03 -1.23e-10 +1.50e-10 +8.96e-01 
+     submitted-method change : +6.03e-01 +6.37e-01 -4.12e-03 +1.04e-09 -2.57e-07 +6.11e-01 
+     drift of unperturbed IC (km):     76421     77159       120         0         0     76588 
+ # 4 lmax0 = 3.0236   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.86e-01 +8.96e-01 +1.10e-03 -1.22e-10 +1.45e-10 +8.88e-01 
+     submitted-method change : +5.63e-01 +5.95e-01 -4.13e-03 +1.04e-09 -2.57e-07 +5.71e-01 
+     drift of unperturbed IC (km):     75420     76137       120         0         0     75587 
+
+===== Submitted orbits =====
+ # 1 lmax0 = 3346.0825   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: -7.58e-03 -7.54e-03 +1.97e-05 -6.81e-07 -3.40e-09 -7.56e-03 
+     submitted-method change : -8.84e-01 -8.85e-01 -2.78e-02 +1.92e-04 +4.11e-06 -8.84e-01 
+     drift of unperturbed IC (km):     37289     36982      1621        11         0     37176 
+ # 2 lmax0 = 1176.0663   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +4.93e-02 +4.88e-02 -7.77e-05 +2.01e-06 +5.07e-09 +4.92e-02 
+     submitted-method change : -9.76e-01 -9.75e-01 +1.79e-02 +4.79e-05 -1.29e-06 -9.76e-01 
+     drift of unperturbed IC (km):    283875    282570      1205         3         0    283638 
+ # 3 lmax0 = 3.0391   (models: sun0, sunpi, srp, j2, albedo, all)
+     re-corrected rel. change: +8.99e-01 +9.09e-01 +1.10e-03 -1.23e-10 +1.50e-10 +9.00e-01 
+     submitted-method change : +6.22e-01 +6.55e-01 -4.11e-03 +1.04e-09 -2.56e-07 +6.29e-01 
+     drift of unperturbed IC (km):     76870     77618       120         0         0     77038 
+
+Total time 14.8 min
+Saved data/perturbed.mat
+######## main_02_perturbed_orbits done in 14.9 min ########
+
+
+######## main_05_numerical_checks ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+JPL fields: x, y, z, vx, vy, vz, jacobi, period, stability
+JPL first row parsed: [-0.41456185 2.7726895e-23 0.9075312 -1.1555581e-12 1.4076145 3.9979936e-13 0.19516273 3.1233144 243.40573]
+JPL L1 halo N   : 15 orbits, max closure 6.9e-11, max rel. diff in stability index 2.0e-12 (mu_JPL = 0.012150585609624)
+JPL L2 halo N   : 15 orbits, max closure 2.4e-10, max rel. diff in stability index 4.3e-06 (mu_JPL = 0.012150585609624)
+JPL L2 halo S   : 15 orbits, max closure 2.4e-10, max rel. diff in stability index 2.5e-06 (mu_JPL = 0.012150585609624)
+JPL L3 halo N   : 15 orbits, max closure 4.3e-09, max rel. diff in stability index 4.4e-05 (mu_JPL = 0.012150585609624)
+JPL L1 vertical : 15 orbits, max closure 1.3e-09, max rel. diff in stability index 9.7e-10 (mu_JPL = 0.012150585609624)
+JPL L3 vertical : 15 orbits, max closure 5.6e-12, max rel. diff in stability index 1.1e-11 (mu_JPL = 0.012150585609624)
+L1 vertical (submitted)  rho_max at tol 1e-10..1e-13: 3346.08246083 3346.08245990 3346.08245994 3346.08245992   (spread 2.8e-10 rel.)
+L2 halo                  rho_max at tol 1e-10..1e-13: 1073.17463764 1073.17463759 1073.17463765 1073.17463765   (spread 6.0e-11 rel.)
+L3 vertical (submitted)  rho_max at tol 1e-10..1e-13: 3.03909215 3.03909215 3.03909215 3.03909215   (spread 2.0e-11 rel.)
+345 monodromy matrices: max |tr M - sum(lam)|/|tr M| = 1.7e-13, max |det M - 1| = 2.4e-09, max closure = 3.9e-09
+Saved data/checks.mat
+######## main_05_numerical_checks done in 0.1 min ########
+
+
+######## make_tables ########
+Paths set. Root: C:\Users\samue\Documents\PHD\Modelling_orbit\Publish\New Journal\FLOQUET-LYAPUNOV STUDY OF PERTURBATION-INDUCED HALO ORBIT
+Tables and numbers.tex written to results\tables
+######## make_tables done in 0.4 min ########

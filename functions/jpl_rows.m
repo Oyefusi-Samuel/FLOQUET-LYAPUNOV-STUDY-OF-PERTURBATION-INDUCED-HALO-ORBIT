@@ -1,12 +1,16 @@
 function D = jpl_rows(data)
 %JPL_ROWS  Numeric matrix from the JPL periodic-orbit API 'data' field.
-% JPL returns an array of arrays of strings; jsondecode may give a cell of
-% cells or a cell matrix depending on the MATLAB version.
+%   Entries can arrive as text ("-4.14E-01") or as numbers (the Jacobi
+%   constant and stability index), so each entry is converted on its own.
+num = @(v) conv1(v);
 if iscell(data) && ~isempty(data) && iscell(data{1})
-    D = cell2mat(cellfun(@(c) str2double(c(:))', data, 'UniformOutput', false));
+    D = cell2mat(cellfun(@(c) cellfun(num, c(:))', data, 'UniformOutput', false));
 elseif iscell(data)
-    D = str2double(data);
+    D = cellfun(num, data);
 else
     D = double(data);
 end
+end
+function x = conv1(v)
+if ischar(v) || isstring(v), x = str2double(v); else, x = double(v); end
 end

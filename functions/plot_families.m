@@ -32,9 +32,9 @@ for L = 1:3
     H = fam.(sprintf('L%d', L)).halo;
     Az = arrayfun(@(m) m.Az, H)*LU;
     le = arrayfun(@(m) m.S.Lexp, H);
-    semilogy(Az, le, '.-', 'Color', col(L,:), 'DisplayName', sprintf('L%d halo', L));
+    plot(Az, le, '.-', 'Color', col(L,:), 'DisplayName', sprintf('L%d halo', L));
 end
-set(gca, 'YScale', 'log');
+set(gca, 'XScale', 'log');
 xlabel('out-of-plane amplitude $A_z$ (km)');
 ylabel('$\ln|\rho_{\max}|/T$ (TU$^{-1}$)'); legend('Location', 'best');
 title('Instability rate per unit time');
@@ -47,7 +47,7 @@ for L = 1:2
     semilogx(rp, n2, '--', 'Color', col(L,:), 'DisplayName', sprintf('L%d $\\nu_2$', L));
 end
 set(gca, 'XScale', 'log', 'XDir', 'reverse');
-yline(1, 'k:'); yline(-1, 'k:');
+yline(1, 'k:', 'HandleVisibility', 'off'); yline(-1, 'k:', 'HandleVisibility', 'off');
 ylim([-6 10]);
 xlabel('perilune radius $r_p$ (km)'); ylabel('stability index');
 legend('Location', 'best'); title('Stability indices towards the NRHOs');
